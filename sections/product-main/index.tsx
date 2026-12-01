@@ -115,7 +115,7 @@ export default function ProductMain({ settings, store, model }: Props) {
 
       {gallery === 'grid' ? (
         <div className="pdp-split">
-          <ul className="pdp-grid" aria-label={`Fotos de ${product.name}`} data-count={product.images.length}>
+          <ul className="pdp-grid" aria-label={`Fotos de ${product.name}`} data-count={product.images.length} tabIndex={0}>
             {product.images.map((image, index) => (
               <li key={image.url}>
                 <Image src={image.url} alt={index === 0 ? product.name : ''} fill sizes={GRID_SIZES} loading={index < 2 ? 'eager' : 'lazy'} fetchPriority={index === 0 ? 'high' : undefined} />
