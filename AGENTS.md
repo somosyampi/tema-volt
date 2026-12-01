@@ -1,7 +1,7 @@
 # tema-volt
 
-O Volt é um tema da vitrine nova da Yampi. A plataforma da Yampi monta o modelo de cada página com o
-núcleo (`@yampi/storefront-core`), e o tema só devolve o HTML. O [README](README.md) explica o uso; este
+O Volt é um tema de eletrônicos da vitrine nova da Yampi. A plataforma da Yampi monta o modelo de cada página com
+o núcleo (`@yampi/storefront-core`), e o tema só devolve o HTML. O [README](README.md) explica o uso; este
 arquivo, como trabalhar no tema.
 
 ## Onde fica cada coisa
@@ -10,23 +10,27 @@ arquivo, como trabalhar no tema.
   temas mostra: descrição, destaques, novidades da versão, imagens de `public/catalogo/` e a loja de demonstração.
 - `config/`: as configurações globais (`settings_schema.json`) e os presets.
 - `sections/<nome>/`: o `schema.json`, que é o que o editor mostra, e o `index.tsx`, com o HTML da seção, que
-  recebe as `SectionProps` do núcleo. Seção ainda sem `index.tsx` sai do `switch` do `src/page.tsx` até migrar.
+  recebe as `SectionProps` do núcleo.
 - `templates/` e `groups/`: as seções iniciais de cada página, o cabeçalho e o rodapé.
 - `src/`: o Worker (`index.tsx`), a montagem da página (`page.tsx`), o código do navegador e as ilhas
-  (`client.tsx`), o que mais de uma seção usa (`shared.tsx`) e os substitutos de `next/*` (`shims/`).
-- `styles/`: um CSS só, com os tokens em `:root`.
-- `public/`: fontes e imagens, servidas em `/_yampi/tema/`.
+  (`client.tsx`, `countdown.tsx`), o card de produto (`card.tsx`), a listagem de categoria e de busca
+  (`listing.tsx`), os ícones (`icons.tsx`), o que mais de uma seção usa (`shared.tsx`, `slides.tsx`, `crumbs.tsx`)
+  e os substitutos de `next/*` (`shims/`).
+- `styles/`: um CSS só, com os tokens em `:root`, e as fontes.
+- `public/`: fontes, as miniaturas dos ícones que o editor mostra e as imagens do catálogo, servidas em
+  `/_yampi/tema/`.
 
 ## Regras
 
 1. **O tema só desenha.** Recebe o modelo pronto e devolve HTML; não busca dados nem chama API. Os valores
    de cada loja vêm do editor, pela API, e nunca moram no tema.
 2. **O HTML de cada seção mora na pasta dela.** Do `@yampi/store-components`, use só as peças de comportamento
-   (preço, card de produto, carrinho, variação, `https`), não seções inteiras.
+   (preço, carrinho, variação, filtros, `https`), não seções inteiras.
 3. **Só quatro pacotes:** `react`, `react-dom`, `@yampi/store-components` e `@yampi/storefront-core`, além dos
    arquivos do tema. O build roda sem rede, com as versões que a plataforma escolhe, e recusa qualquer outro
    import.
-4. **JavaScript no navegador só onde HTML e CSS não chegam.** Uma ilha é um componente `'use client'`,
+4. **JavaScript no navegador só onde HTML e CSS não chegam.** Menu, filtros, ordenação e carrinho são popover e
+   `<dialog>`; carrosséis, scroll-snap; perguntas, `<details>`. Uma ilha é um componente `'use client'`,
    exportado pelo nome, com duas pontas que usam o mesmo nome:
    - no servidor, ele é desenhado dentro do `island()` do `src/island.tsx`, que põe o marcador `yampi-island`
      com o nome e as props;
@@ -38,13 +42,18 @@ arquivo, como trabalhar no tema.
    das lojas.
 6. **Host externo** (imagem, iframe) que uma seção usa é declarado em `hosts`, no `theme.json`, e o build
    confere o formato.
-7. **Um CSS só,** sem framework: cada regra pesa em todas as páginas.
+7. **Um CSS só,** sem framework: cada regra pesa em todas as páginas. Cores, fontes e medidas vêm dos tokens de
+   `:root`, que as configurações globais com `css` trocam ao vivo no editor; prefira um token a uma configuração
+   que mude o HTML.
+8. **Ícone novo** entra em `src/icons.tsx` e, se o lojista o escolhe no editor, também em `public/icons/`, com o
+   mesmo desenho.
 
 ## Antes de dar por pronto
 
 - `npm run build`: valida o contrato e compila.
 - Confira no navegador as páginas que a mudança toca, pelo conteúdo, na prévia de uma loja de teste: o
-  `yampi theme push` devolve o link.
+  `yampi theme push` devolve o link. Confira também os três presets e as larguras de celular, tablet e
+  computador.
 - Numa migração de seção, o HTML tem de sair igual ao de antes, página por página.
 
 ## Publicação
