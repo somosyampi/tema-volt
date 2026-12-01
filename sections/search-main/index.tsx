@@ -33,5 +33,5 @@ export default function SearchMain({ settings, store, model }: Props) {
     )
 
   if (model.page !== 'listing') return null
-  return <ListingView listing={model.listing} store={store} model={model} settings={settings} title={fill(settings.title) || model.listing.title} empty={fill(settings.empty_text)} after={popular} />
+  return <ListingView listing={model.listing} store={store} model={model} settings={settings} title={fill(settings.title) || model.listing.title} empty={fill(settings.empty_text)} after={model.listing.products.length ? null : popular} />
 }
