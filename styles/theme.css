@@ -1456,6 +1456,65 @@ button {
   translate: 3px 0;
 }
 
+.cats-list[data-layout='circles'] {
+  display: grid;
+  grid-auto-columns: 104px;
+  grid-auto-flow: column;
+  gap: 18px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.cats-list[data-layout='circles'] > li {
+  scroll-snap-align: start;
+}
+
+.cats-list[data-layout='circles'] .cat {
+  grid-template: 'icon' 'name' / minmax(0, 1fr);
+  gap: 12px;
+  align-content: start;
+  align-items: start;
+  justify-items: center;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: center;
+}
+
+.cats-list[data-layout='circles'] .cat:hover {
+  box-shadow: none;
+}
+
+.cats-list[data-layout='circles'] .cat-icon {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border: 1px solid var(--c-line);
+  border-radius: 50%;
+  background: var(--c-surface);
+}
+
+.cats-list[data-layout='circles'] .cat-icon .icon {
+  width: 34%;
+  height: 34%;
+}
+
+.cats-list[data-layout='circles'] .cat:hover .cat-icon {
+  border-color: var(--c-accent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--c-accent) 18%, transparent);
+}
+
+.cats-list[data-layout='circles'] .cat-name {
+  font-size: 14px;
+}
+
+.cats-list[data-layout='circles'] :is(.cat-go, .cat-index) {
+  display: none;
+}
+
 .cats-list[data-layout='pills'] {
   display: flex;
   flex-wrap: wrap;
@@ -1491,6 +1550,18 @@ button {
     grid-auto-flow: row;
     grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
     overflow: visible;
+  }
+
+  .cats-list[data-layout='circles'] {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px 32px;
+    justify-content: center;
+    overflow: visible;
+  }
+
+  .cats-list[data-layout='circles'] > li {
+    width: 128px;
   }
 }
 

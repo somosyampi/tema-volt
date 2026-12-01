@@ -188,6 +188,10 @@
           "label": "Blocos"
         },
         {
+          "value": "circles",
+          "label": "Círculos"
+        },
+        {
           "value": "pills",
           "label": "Etiquetas"
         }
