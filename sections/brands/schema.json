@@ -19,7 +19,7 @@
       "id": "title",
       "type": "text",
       "label": "Título",
-      "default": "As marcas que você confia"
+      "default": "As marcas em que você confia"
     },
     {
       "id": "items",
