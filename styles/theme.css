@@ -125,8 +125,7 @@ button {
   outline-offset: -2px;
 }
 
-.sr-only,
-.tabs > section > h2 {
+.sr-only {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -165,7 +164,6 @@ button {
 .options legend,
 .customizations :is(summary, legend),
 .product-facts dt,
-.tabs > label,
 .ft h2,
 .sheet dt,
 .compare-table tbody th,
@@ -3911,7 +3909,6 @@ button.gallery-main:enabled {
 }
 
 .combos h2,
-.feedback > :is(section, .tabs) > h2,
 .feedback > section > h2 {
   margin-bottom: clamp(18px, 2.4vw, 28px);
   font-size: calc(clamp(24px, 2.8vw, 34px) * var(--heading-scale, 100) / 100);
@@ -4032,53 +4029,8 @@ button.gallery-main:enabled {
   }
 }
 
-.tabs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 8px;
-}
-
-.tabs > input {
-  position: absolute;
-  opacity: 0;
-}
-
-.tabs > label {
-  padding: 10px 16px;
-  border: 1px solid var(--c-line);
-  border-radius: 999px;
-  color: var(--c-muted);
-  cursor: pointer;
-}
-
-.tabs > label span {
-  margin-left: 4px;
-  color: var(--c-text);
-}
-
-.tabs > input:checked + label {
-  border-color: var(--c-text);
-  background: var(--c-text);
-  color: var(--c-bg);
-}
-
-.tabs > input:checked + label span {
-  color: inherit;
-}
-
-.tabs > input:focus-visible + label {
-  outline: 2px solid var(--c-text);
-  outline-offset: 2px;
-}
-
-.tabs > section {
-  flex: 0 0 100%;
-  padding-top: 28px;
-}
-
-.tab-reviews:not(:checked) ~ .reviews,
-.tab-questions:not(:checked) ~ .questions {
-  display: none;
+.reviews + .questions {
+  margin-top: clamp(40px, 5vw, 64px);
 }
 
 .reviews-summary {
