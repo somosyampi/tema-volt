@@ -51,7 +51,7 @@ export default function ProductMain({ settings, store, model }: Props) {
       images={gallery === 'grid' ? [] : product.images}
       prices={settings.show_installments ? product.prices : { ...product.prices, installments: undefined }}
       variations={product.variations}
-      skus={product.skus}
+      skus={gallery === 'grid' ? product.skus.map((sku) => ({ ...sku, images: { data: [] } })) : product.skus}
       tiers={product.tiers}
       flags={product.flags}
       ratings={settings.show_ratings ? product.rated?.ratings : undefined}
