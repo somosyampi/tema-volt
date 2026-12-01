@@ -47,6 +47,9 @@ arquivo, como trabalhar no tema.
    que mude o HTML.
 8. **Ícone novo** entra em `src/icons.tsx` e, se o lojista o escolhe no editor, também em `public/icons/`, com o
    mesmo desenho.
+9. **Os estilos de cabeçalho, carrinho, rodapé, card, página de produto e filtros** são `select` das
+   configurações globais, sem `css`, que chegam ao HTML como `data-*`; os presets os combinam. O cabeçalho
+   transparente se sobrepõe ao banner pela altura em `--hd-h`: quem muda a altura do cabeçalho muda o token.
 
 ## Antes de dar por pronto
 

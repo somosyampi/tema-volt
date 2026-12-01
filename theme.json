@@ -11,7 +11,7 @@
     ]
   },
   "catalog": {
-    "description": "Um tema preciso para lojas de eletrônicos, informática e acessórios: grade técnica, preços e especificações em fonte mono, comparativo de produtos, ofertas com contagem regressiva e destaques técnicos. Traz três estilos prontos, claro, escuro e grafite, e tudo se ajusta no editor visual.",
+    "description": "Um tema preciso para lojas de eletrônicos, informática e acessórios: grade técnica, preços e especificações em fonte mono, comparativo de produtos, ofertas com contagem regressiva e destaques técnicos. Cabeçalho, carrinho, rodapé, cards e página de produto têm estilos para escolher no editor.",
     "highlights": [
       "Feito para eletrônicos, informática, áudio, games e acessórios",
       "Comparativo de 2 a 4 produtos, com as linhas escritas no editor",
@@ -19,8 +19,8 @@
       "Destaques técnicos com ícones e números, como bateria e tela",
       "Categorias com ícones, marcas e benefícios de garantia e frete",
       "Cards com parcelas, preço no Pix, selo de desconto e compra rápida",
-      "Três estilos prontos: Claro, Escuro e Grafite com lima",
-      "Cores, fontes, cantos, botões e cards ajustáveis sem código"
+      "Presets Claro, Escuro e Grafite com lima, cada um com seus estilos",
+      "Três estilos de cabeçalho, carrinho, rodapé e card, à escolha no editor"
     ],
     "changes": [
       "Primeira versão do tema."
