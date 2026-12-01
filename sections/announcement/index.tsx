@@ -9,22 +9,13 @@ export default function Announcement({ settings, store, model }: Props) {
   const messages: Settings[] = own.length ? own : payment(store).map((text) => ({ text, link: null }))
   if (!messages.length) return null
 
-  const list = (copy: boolean) => (
-    <ul className="notice-list" aria-hidden={copy || undefined}>
-      {messages.map((message, index) => (
-        <li key={index}>
-          {message.link && !copy ? <Link href={toRoute(message.link, store.base_url)}>{message.text}</Link> : message.text}
-        </li>
-      ))}
-    </ul>
-  )
-
   return (
-    <div className="notice" data-many={messages.length > 1 || undefined} style={{ '--notice-bg': settings.background ?? undefined, '--notice-fg': settings.text_color ?? undefined } as CSSProperties}>
-      <div className="notice-track">
-        {list(false)}
-        {messages.length > 1 && list(true)}
-      </div>
+    <div className="notice" style={{ '--notice-bg': settings.background ?? undefined, '--notice-fg': settings.text_color ?? undefined } as CSSProperties}>
+      <ul className="notice-list">
+        {messages.map((message, index) => (
+          <li key={index}>{message.link ? <Link href={toRoute(message.link, store.base_url)}>{message.text}</Link> : message.text}</li>
+        ))}
+      </ul>
     </div>
   )
 }
