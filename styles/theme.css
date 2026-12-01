@@ -4310,6 +4310,10 @@ button.gallery-main:enabled {
   [data-buy-bar] .ft {
     padding-bottom: 84px;
   }
+
+  [data-buy-bar] .cookie-notice {
+    bottom: calc(77px + max(10px, env(safe-area-inset-bottom)));
+  }
 }
 
 @media (min-width: 760px) {
