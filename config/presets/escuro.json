@@ -31,6 +31,16 @@
     "button_font": "var(--body)",
     "radius": 8,
     "grid_lines": 1,
-    "card_ratio": "1 / 1"
+    "card_ratio": "1 / 1",
+    "header_layout": "center",
+    "header_position": "sticky",
+    "header_transparent": true,
+    "menu_mobile": "full",
+    "footer_layout": "brand",
+    "card_style": "open",
+    "product_gallery": "grid",
+    "product_details": "tabs",
+    "listing_filters": "top",
+    "cart_layout": "modal"
   }
 }
