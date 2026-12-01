@@ -12,7 +12,7 @@ export default function Shelf({ settings, model, preview }: Props) {
         <Section settings={settings} className="shelf">
           <div className="wrap">
             <Head {...head} />
-            <ExampleCards count={settings.columns} />
+            <ExampleCards count={settings.columns} style={model.settings.card_style} />
             <Hint>Escolha uma coleção para mostrar os produtos dela.</Hint>
           </div>
         </Section>

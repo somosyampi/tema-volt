@@ -15,7 +15,7 @@ export default function Featured({ settings, store, model, preview }: Props) {
         <Section settings={settings} className="featured">
           <div className="wrap">
             <Head {...head} />
-            <ExampleCards />
+            <ExampleCards style={model.settings.card_style} />
             <Hint>Escolha os produtos em destaque: 5 ou 9 completam a grade.</Hint>
           </div>
         </Section>

@@ -589,6 +589,29 @@
     "help": "O quadriculado no fundo do banner principal e das seções em destaque."
   },
   {
+    "id": "card_style",
+    "type": "select",
+    "label": "Estilo",
+    "group": "Card de produto",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "framed",
+        "label": "Moldura"
+      },
+      {
+        "value": "open",
+        "label": "Vitrine"
+      },
+      {
+        "value": "spec",
+        "label": "Ficha técnica"
+      }
+    ],
+    "default": "framed",
+    "help": "Vale em todas as vitrines: categorias, busca, coleções e produtos relacionados."
+  },
+  {
     "id": "card_ratio",
     "type": "select",
     "label": "Formato da foto",
@@ -628,25 +651,6 @@
     ],
     "default": "contain",
     "css": "--card-fit",
-    "display": "buttons"
-  },
-  {
-    "id": "card_border",
-    "type": "select",
-    "label": "Borda",
-    "group": "Card de produto",
-    "options": [
-      {
-        "value": 1,
-        "label": "Com borda"
-      },
-      {
-        "value": 0,
-        "label": "Sem borda"
-      }
-    ],
-    "default": 1,
-    "css": "--card-border",
     "display": "buttons"
   },
   {

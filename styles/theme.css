@@ -1741,6 +1741,95 @@ button {
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 13'%3E%3Cpath d='M7 0l2.1 4.4 4.9.6-3.6 3.4.9 4.6L7 10.8 2.7 13l.9-4.6L0 5l4.9-.6z'/%3E%3C/svg%3E") 0 / 13.6px 12px repeat-x;
 }
 
+.card[data-style='open'] {
+  border: 0;
+  background: none;
+}
+
+.card[data-style='open']:hover {
+  box-shadow: none;
+}
+
+.card[data-style='open'] .card-media {
+  margin: 0;
+  border-radius: var(--r);
+  background: var(--c-surface);
+  transition: box-shadow 0.25s;
+}
+
+.card[data-style='open']:hover .card-media {
+  box-shadow: inset 0 0 0 1px var(--c-line), var(--shadow);
+}
+
+.card[data-style='open'] .card-body {
+  padding: 14px 2px 4px;
+}
+
+.card[data-style='open'] .card-media .badge {
+  top: auto;
+  bottom: 10px;
+}
+
+.card[data-style='open'] .price {
+  font-size: 18px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .card[data-style='open'] .quick-buy {
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+
+  .card[data-style='open']:is(:hover, :focus-within) .quick-buy {
+    opacity: 1;
+  }
+}
+
+.card[data-style='spec'] {
+  border-radius: calc(var(--r) * 0.5);
+}
+
+.card[data-style='spec'] .card-media {
+  margin: 0;
+  border-bottom: 1px solid var(--c-line);
+  border-radius: calc(var(--r) * 0.5) calc(var(--r) * 0.5) 0 0;
+}
+
+.card[data-style='spec'] .card-body {
+  gap: 0;
+  padding: 0;
+}
+
+.card[data-style='spec'] .card-specs {
+  padding: 10px 14px;
+  border-bottom: 1px dashed var(--c-line);
+}
+
+.card[data-style='spec'] .card-specs span {
+  padding: 0;
+  border: 0;
+}
+
+.card[data-style='spec'] .card-specs span + span::before {
+  margin-right: 4px;
+  content: '·';
+}
+
+.card[data-style='spec'] :is(.card-name, .rating) {
+  margin: 12px 14px 0;
+}
+
+.card[data-style='spec'] .card-price {
+  margin-top: auto;
+  padding: 12px 14px 14px;
+  border-top: 1px solid var(--c-line);
+  background: var(--soft);
+}
+
+.card[data-style='spec'] .card-body > :has(+ .card-price) {
+  margin-bottom: 14px;
+}
+
 .grid[data-rail] {
   grid-template-columns: none;
   grid-auto-columns: 64%;

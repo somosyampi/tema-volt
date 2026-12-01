@@ -14,12 +14,13 @@ export const CARD_SIZES = '(min-width: 1200px) 300px, (min-width: 700px) 30vw, 5
 const LABELS = { add: 'Adicionar {name} ao carrinho' }
 const BLANK = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='
 
-type CardOptions = { quickBuy: boolean; hover: boolean; parcels: number; minParcel: number; pix: number }
+type CardOptions = { style: string; quickBuy: boolean; hover: boolean; parcels: number; minParcel: number; pix: number }
 
 export function cardOptions({ settings, store }: Model): CardOptions {
   const card = store.payment_methods.find((method) => method.type === 'credit_card')?.installments as { interest_free?: number; min_value?: number | string } | null | undefined
 
   return {
+    style: (settings.card_style as string) ?? 'framed',
     quickBuy: settings.quick_buy !== false,
     hover: settings.card_hover !== false,
     parcels: card?.interest_free ?? 0,
@@ -56,7 +57,7 @@ export function Card({ product, options, sizes = CARD_SIZES, eager = false, prio
   const flags = product.flags?.data ?? []
 
   return (
-    <li className="card">
+    <li className="card" data-style={options.style}>
       <span className="card-media">
         {first && <Image src={first.url} alt="" fill sizes={sizes} loading={eager ? 'eager' : 'lazy'} fetchPriority={priority ? 'high' : undefined} />}
         {options.hover && second && <Alternate src={second.url} sizes={sizes} />}
@@ -111,11 +112,11 @@ export function Grid({ products, options, sizes, eager = 0, layout = 'grid', col
   return rail ? <div className="rail">{list}</div> : list
 }
 
-export function ExampleCards({ count = 4 }: { count?: number }) {
+export function ExampleCards({ count = 4, style }: { count?: number; style?: string }) {
   return (
     <ul className="grid" style={{ '--cols': count } as CSSProperties}>
       {Array.from({ length: count }, (_, index) => (
-        <li key={index} className="card">
+        <li key={index} className="card" data-style={style}>
           <span className="card-media">
             <img className="example" src={EXAMPLE_IMAGE} alt="" />
           </span>
