@@ -13,6 +13,17 @@
   ],
   "settings": [
     {
+      "id": "kicker",
+      "type": "text",
+      "label": "Sobretítulo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Sobre a loja"
+    },
+    {
       "id": "text",
       "type": "richtext",
       "label": "Texto",
@@ -21,18 +32,30 @@
           "type": "paragraph",
           "children": [
             {
-              "text": "Use este espaço para contar a história da sua marca, explicar como funcionam as trocas ou dar um recado aos seus clientes."
+              "text": "Use este espaço para contar a história da loja, explicar como funcionam a garantia e as trocas ou dar um recado aos clientes."
             }
           ]
         }
       ]
     },
     {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "help": "Vazio, o botão não aparece."
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "default": "/"
+    },
+    {
       "id": "align",
       "type": "select",
       "label": "Alinhamento",
+      "group": "Layout",
       "display": "buttons",
-      "default": "center",
       "options": [
         {
           "value": "left",
@@ -41,28 +64,73 @@
         {
           "value": "center",
           "label": "Centro"
+        }
+      ],
+      "default": "center"
+    },
+    {
+      "id": "width",
+      "type": "select",
+      "label": "Largura",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "narrow",
+          "label": "Estreita"
         },
         {
-          "value": "right",
-          "label": "Direita"
+          "value": "wide",
+          "label": "Larga"
         }
-      ]
+      ],
+      "default": "narrow"
     },
     {
-      "id": "narrow",
+      "id": "framed",
       "type": "boolean",
-      "label": "Largura reduzida",
-      "default": true
+      "label": "Com moldura",
+      "group": "Layout",
+      "default": false
     },
     {
-      "id": "background_color",
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em cima e embaixo",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "small",
+          "label": "Pequeno"
+        },
+        {
+          "value": "medium",
+          "label": "Médio"
+        },
+        {
+          "value": "large",
+          "label": "Grande"
+        }
+      ],
+      "default": "medium"
+    },
+    {
+      "id": "background",
       "type": "color",
-      "label": "Cor de fundo"
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, segue o fundo da página."
     },
     {
       "id": "text_color",
       "type": "color",
-      "label": "Cor do texto"
+      "label": "Cor do texto",
+      "group": "Cores"
     }
   ]
 }

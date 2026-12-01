@@ -11,26 +11,8 @@
       "type": "text",
       "label": "Título",
       "group": "Topo",
-      "default": "Resultados para “{busca}”",
-      "help": "{busca} vira o termo buscado."
-    },
-    {
-      "id": "title_align",
-      "type": "select",
-      "label": "Alinhamento do título",
-      "group": "Topo",
-      "display": "buttons",
-      "options": [
-        {
-          "value": "left",
-          "label": "Esquerda"
-        },
-        {
-          "value": "center",
-          "label": "Centro"
-        }
-      ],
-      "default": "center"
+      "help": "{busca} vira o termo buscado.",
+      "default": "Resultados para “{busca}”"
     },
     {
       "id": "show_breadcrumbs",
@@ -51,10 +33,11 @@
       "type": "number",
       "label": "Produtos por linha no computador",
       "group": "Produtos",
+      "help": "Com os filtros na lateral, uma coluna a menos.",
       "min": 2,
       "max": 5,
       "step": 1,
-      "default": 3
+      "default": 4
     },
     {
       "id": "columns_mobile",
@@ -65,6 +48,25 @@
       "max": 2,
       "step": 1,
       "default": 2
+    },
+    {
+      "id": "grid_style",
+      "type": "select",
+      "label": "Disposição dos cards",
+      "group": "Produtos",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "cards",
+          "label": "Separados"
+        },
+        {
+          "value": "lines",
+          "label": "Grade técnica"
+        }
+      ],
+      "default": "cards",
+      "help": "Na grade técnica, os cards dividem as linhas, como numa planilha."
     },
     {
       "id": "filters",
@@ -129,15 +131,15 @@
       "type": "text",
       "label": "Mensagem",
       "group": "Sem resultados",
-      "default": "Nenhuma peça encontrada para “{busca}”."
+      "default": "Nenhum produto encontrado para “{busca}”."
     },
     {
       "id": "show_popular",
       "type": "boolean",
       "label": "Sugerir os mais buscados",
       "group": "Sem resultados",
-      "default": true,
-      "help": "Os termos mais buscados da loja, também na busca curta demais."
+      "help": "Os termos mais buscados da loja, também na busca curta demais.",
+      "default": true
     },
     {
       "id": "popular_title",

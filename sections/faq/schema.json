@@ -1,0 +1,180 @@
+{
+  "name": "Perguntas frequentes",
+  "icon": "comment",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "kicker",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Dúvidas"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Perguntas frequentes"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "default": "Não encontrou o que procurava? Fale com o nosso atendimento."
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Perguntas",
+      "max": 20,
+      "fields": [
+        {
+          "id": "question",
+          "type": "text",
+          "label": "Pergunta"
+        },
+        {
+          "id": "answer",
+          "type": "richtext",
+          "label": "Resposta"
+        }
+      ],
+      "default": [
+        {
+          "question": "Os produtos têm garantia?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Sim. Todos os produtos são novos, saem com nota fiscal e têm a garantia do fabricante, informada na página de cada um."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Qual é o prazo de entrega?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "O prazo e o valor do frete aparecem no carrinho, assim que você informa o CEP. O pedido é despachado depois da confirmação do pagamento."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Quais são as formas de pagamento?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Cartão de crédito, Pix e boleto. No cartão, você pode parcelar a compra; as parcelas aparecem na página do produto."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Posso trocar ou devolver?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Você tem até 7 dias depois de receber o pedido para desistir da compra. Produtos com defeito seguem a garantia do fabricante."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Disposição",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "side",
+          "label": "Título ao lado"
+        },
+        {
+          "value": "stacked",
+          "label": "Título em cima"
+        }
+      ],
+      "default": "side"
+    },
+    {
+      "id": "first_open",
+      "type": "boolean",
+      "label": "Primeira pergunta aberta",
+      "group": "Layout",
+      "default": true
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "help": "Vazio, o botão não aparece.",
+      "default": "Falar com o atendimento"
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "default": "/"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em cima e embaixo",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "small",
+          "label": "Pequeno"
+        },
+        {
+          "value": "medium",
+          "label": "Médio"
+        },
+        {
+          "value": "large",
+          "label": "Grande"
+        }
+      ],
+      "default": "medium"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, segue o fundo da página."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
+    }
+  ]
+}

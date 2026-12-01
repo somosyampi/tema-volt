@@ -1,0 +1,107 @@
+{
+  "name": "Marcas",
+  "icon": "stars",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "kicker",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Marcas oficiais"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "As marcas que você confia"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Marcas",
+      "max": 18,
+      "fields": [
+        {
+          "id": "name",
+          "type": "text",
+          "label": "Nome",
+          "help": "Aparece no lugar do logo quando não há imagem."
+        },
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Logo"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "default": []
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Marcas por linha no computador",
+      "group": "Layout",
+      "min": 3,
+      "max": 8,
+      "step": 1,
+      "default": 6
+    },
+    {
+      "id": "grayscale",
+      "type": "boolean",
+      "label": "Logos em tons de cinza",
+      "group": "Layout",
+      "help": "A cor volta ao passar o mouse.",
+      "default": true
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em cima e embaixo",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "small",
+          "label": "Pequeno"
+        },
+        {
+          "value": "medium",
+          "label": "Médio"
+        },
+        {
+          "value": "large",
+          "label": "Grande"
+        }
+      ],
+      "default": "medium"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, segue o fundo da página."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
+    }
+  ]
+}

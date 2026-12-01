@@ -5,16 +5,32 @@
       "type": "hero"
     },
     {
-      "id": "shelf",
+      "id": "categorias",
+      "type": "categories"
+    },
+    {
+      "id": "vitrine",
       "type": "shelf"
     },
     {
-      "id": "story",
-      "type": "story"
+      "id": "ofertas",
+      "type": "deals"
     },
     {
-      "id": "perks",
+      "id": "destaques",
+      "type": "specs"
+    },
+    {
+      "id": "comparativo",
+      "type": "compare"
+    },
+    {
+      "id": "beneficios",
       "type": "perks"
+    },
+    {
+      "id": "duvidas",
+      "type": "faq"
     }
   ]
 }

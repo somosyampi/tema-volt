@@ -15,146 +15,225 @@
     {
       "id": "items",
       "type": "list",
-      "label": "Itens",
-      "max": 12,
+      "label": "Benefícios",
+      "max": 6,
       "fields": [
         {
           "id": "icon",
           "type": "select",
           "label": "Ícone",
+          "display": "images",
           "options": [
             {
-              "value": "money",
-              "label": "Desconto / Preço",
-              "image": "/icons/money.svg"
+              "value": "truck",
+              "label": "Frete e entrega",
+              "image": "/icons/truck.svg"
             },
             {
-              "value": "star-rating",
-              "label": "Favorito / Qualidade",
-              "image": "/icons/star-rating.svg"
+              "value": "card",
+              "label": "Parcelamento",
+              "image": "/icons/card.svg"
             },
             {
-              "value": "shipment",
-              "label": "Frete / Entrega",
-              "image": "/icons/shipment.svg"
+              "value": "shield",
+              "label": "Garantia",
+              "image": "/icons/shield.svg"
             },
             {
-              "value": "billet",
-              "label": "Pagamento boleto",
-              "image": "/icons/billet.svg"
-            },
-            {
-              "value": "credit-card",
-              "label": "Pagamento cartão",
-              "image": "/icons/credit-card.svg"
+              "value": "lock",
+              "label": "Compra segura",
+              "image": "/icons/lock.svg"
             },
             {
               "value": "pix",
-              "label": "Pagamento pix",
+              "label": "Pix",
               "image": "/icons/pix.svg"
             },
             {
+              "value": "refresh",
+              "label": "Troca e devolução",
+              "image": "/icons/refresh.svg"
+            },
+            {
+              "value": "support",
+              "label": "Atendimento",
+              "image": "/icons/support.svg"
+            },
+            {
               "value": "clock",
-              "label": "Prazo / Tempo",
+              "label": "Prazo",
               "image": "/icons/clock.svg"
             },
             {
               "value": "gift",
-              "label": "Presente / Brinde",
+              "label": "Presente",
               "image": "/icons/gift.svg"
             },
             {
-              "value": "package",
-              "label": "Produto / Embalagem",
-              "image": "/icons/package.svg"
+              "value": "box",
+              "label": "Embalagem",
+              "image": "/icons/box.svg"
             },
             {
-              "value": "lock",
-              "label": "Segurança",
-              "image": "/icons/lock.svg"
+              "value": "star",
+              "label": "Avaliação",
+              "image": "/icons/star.svg"
             },
             {
-              "value": "support",
-              "label": "Suporte / Atendimento",
-              "image": "/icons/support.svg"
+              "value": "bolt",
+              "label": "Potência e carregamento",
+              "image": "/icons/bolt.svg"
             },
             {
-              "value": "refresh",
-              "label": "Troca / Devolução",
-              "image": "/icons/refresh.svg"
+              "value": "battery",
+              "label": "Bateria",
+              "image": "/icons/battery.svg"
+            },
+            {
+              "value": "screen",
+              "label": "Tela",
+              "image": "/icons/screen.svg"
+            },
+            {
+              "value": "camera",
+              "label": "Câmera",
+              "image": "/icons/camera.svg"
+            },
+            {
+              "value": "chip",
+              "label": "Processador",
+              "image": "/icons/chip.svg"
+            },
+            {
+              "value": "storage",
+              "label": "Armazenamento",
+              "image": "/icons/storage.svg"
+            },
+            {
+              "value": "signal",
+              "label": "Sinal e 5G",
+              "image": "/icons/signal.svg"
+            },
+            {
+              "value": "wifi",
+              "label": "Wi-Fi",
+              "image": "/icons/wifi.svg"
+            },
+            {
+              "value": "bluetooth",
+              "label": "Bluetooth",
+              "image": "/icons/bluetooth.svg"
+            },
+            {
+              "value": "droplet",
+              "label": "Resistência à água",
+              "image": "/icons/droplet.svg"
+            },
+            {
+              "value": "gauge",
+              "label": "Desempenho",
+              "image": "/icons/gauge.svg"
             }
           ],
-          "display": "images"
+          "default": "shield"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Título"
         },
         {
           "id": "text",
-          "type": "richtext",
+          "type": "text",
           "label": "Texto"
         }
       ],
       "default": [
         {
-          "icon": "shipment",
-          "text": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Envio rápido e garantido",
-                  "bold": true
-                },
-                {
-                  "text": ", para todo Brasil"
-                }
-              ]
-            }
-          ]
+          "icon": "truck",
+          "title": "Frete para todo o Brasil",
+          "text": "Prazo e valor calculados no carrinho"
         },
         {
-          "icon": "credit-card",
-          "text": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Parcele suas compras",
-                  "bold": true
-                },
-                {
-                  "text": " com cartão de crédito"
-                }
-              ]
-            }
-          ]
+          "icon": "card",
+          "title": "Parcele sem juros",
+          "text": "No cartão de crédito"
+        },
+        {
+          "icon": "shield",
+          "title": "Garantia de fábrica",
+          "text": "Produtos originais com nota fiscal"
         },
         {
           "icon": "lock",
-          "text": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Loja confiável",
-                  "bold": true
-                },
-                {
-                  "text": " com tecnologia segura"
-                }
-              ]
-            }
-          ]
+          "title": "Compra segura",
+          "text": "Seus dados sempre protegidos"
         }
       ]
     },
     {
+      "id": "layout",
+      "type": "select",
+      "label": "Disposição",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "strip",
+          "label": "Faixa"
+        },
+        {
+          "value": "cards",
+          "label": "Blocos"
+        }
+      ],
+      "default": "strip"
+    },
+    {
       "id": "icon_color",
       "type": "color",
-      "label": "Cor dos ícones"
+      "label": "Cor dos ícones",
+      "group": "Cores",
+      "help": "Vazio, segue a cor de acento."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em cima e embaixo",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "small",
+          "label": "Pequeno"
+        },
+        {
+          "value": "medium",
+          "label": "Médio"
+        },
+        {
+          "value": "large",
+          "label": "Grande"
+        }
+      ],
+      "default": "medium"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, segue o fundo da página."
     },
     {
       "id": "text_color",
       "type": "color",
-      "label": "Cor do texto"
+      "label": "Cor do texto",
+      "group": "Cores"
     }
   ]
 }

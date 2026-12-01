@@ -8,17 +8,93 @@
   "static": true,
   "settings": [
     {
+      "id": "logo_position",
+      "type": "select",
+      "label": "Logo",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "left",
+          "label": "À esquerda"
+        },
+        {
+          "value": "center",
+          "label": "No centro"
+        }
+      ],
+      "default": "left"
+    },
+    {
+      "id": "menu_style",
+      "type": "select",
+      "label": "Menu no computador",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "bar",
+          "label": "Barra de categorias"
+        },
+        {
+          "value": "button",
+          "label": "Botão de categorias"
+        }
+      ],
+      "default": "bar",
+      "help": "No celular, as categorias abrem sempre num painel."
+    },
+    {
+      "id": "menu_label",
+      "type": "text",
+      "label": "Texto do botão de categorias",
+      "group": "Layout",
+      "default": "Categorias",
+      "visible_if": {
+        "menu_style": "button"
+      }
+    },
+    {
+      "id": "menu_icons",
+      "type": "boolean",
+      "label": "Ícones nas categorias",
+      "group": "Layout",
+      "help": "Escolhidos pelo nome de cada categoria.",
+      "default": true
+    },
+    {
       "id": "promotions",
       "type": "boolean",
       "label": "Promoções no menu",
+      "group": "Menu",
       "default": true
+    },
+    {
+      "id": "links",
+      "type": "list",
+      "label": "Links extras",
+      "group": "Menu",
+      "max": 4,
+      "fields": [
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Texto"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "default": []
     },
     {
       "id": "search_placeholder",
       "type": "text",
       "label": "Texto do campo",
       "group": "Busca",
-      "default": "Buscar"
+      "default": "Buscar produtos, marcas e categorias"
     },
     {
       "id": "search_complete",

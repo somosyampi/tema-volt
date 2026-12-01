@@ -1,7 +1,7 @@
 import { Rating } from '@yampi/store-components/rating'
 import type { ReviewValue } from '@yampi/storefront-core/model'
 import type { CSSProperties } from 'react'
-import type { Props } from '../../src/shared'
+import { Head, Section, type Props } from '../../src/shared'
 import Link from '../../src/shims/link'
 
 const EXAMPLES: ReviewValue[] = [1, 2, 3].map((id) => ({
@@ -15,23 +15,25 @@ const EXAMPLES: ReviewValue[] = [1, 2, 3].map((id) => ({
 
 export default function Testimonials({ settings, preview }: Props) {
   const reviews: ReviewValue[] = settings.reviews.length || !preview ? settings.reviews : EXAMPLES
-  const { title, visible = 4 } = settings
   if (!reviews.length) return null
 
   return (
-    <section className="testimonials" style={{ '--visible': visible } as CSSProperties}>
-      {title && <h2>{title}</h2>}
-      <ul>
-        {reviews.map((review, index) => (
-          <li key={index} className="testimonial">
-            <Rating value={review.rating} />
-            <blockquote>{review.message}</blockquote>
-            <p className="byline">
-              <strong>{review.name}</strong> {review.product && <Link href={`/produto/${review.product.slug}`}>{review.product.name}</Link>}
-            </p>
-          </li>
-        ))}
-      </ul>
-    </section>
+    <Section settings={settings} className="reviews-s">
+      <div className="wrap">
+        <Head kicker={settings.kicker} title={settings.title} />
+        <ul className="quotes" style={{ '--visible': settings.visible } as CSSProperties}>
+          {reviews.map((review) => (
+            <li key={review.id} className="quote">
+              <Rating value={review.rating} />
+              <blockquote>{review.message}</blockquote>
+              <p className="quote-by">
+                <strong>{review.name}</strong>
+                {review.product && <Link href={`/produto/${review.product.slug}`}>{review.product.name}</Link>}
+              </p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </Section>
   )
 }

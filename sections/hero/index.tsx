@@ -1,31 +1,56 @@
 import type { Banner } from '@yampi/store-components/lib/home'
-import { fill } from '@yampi/store-components/lib/labels'
-import { useId, type CSSProperties } from 'react'
-import { Art, exampleBanner, type Props } from '../../src/shared'
+import { Art, Button, cta, exampleBanner, Section, type Props, type Settings } from '../../src/shared'
+import { Slides } from '../../src/slides'
 
-const LABELS = { region: 'Destaques', slide: 'Ir para o banner {index} de {total}' }
+const SIZES: Record<string, string> = { split: '(min-width: 1000px) 50vw, 100vw', center: '(min-width: 1320px) 1240px, 100vw', image: '100vw' }
 
 export default function Hero({ settings, store, preview }: Props) {
-  const id = useId()
-  const banners: Banner[] = settings.banners.length || !preview ? settings.banners : [exampleBanner(-1)]
-  const slides = banners.map((banner, index) => <Art key={banner.id} banner={banner} storeUrl={store.base_url} sizes="100vw" priority={index === 0} className="hero" />)
-  if (slides.length < 2) return slides[0] ?? null
+  const layout: string = settings.layout
+  const banners: Banner[] = settings.banners.length || !preview || layout !== 'image' ? settings.banners : [exampleBanner(-1)]
+  const stats = (settings.stats as Settings[]).filter((stat) => stat.value || stat.label)
+  const actions = [cta(settings, store.base_url), cta(settings, store.base_url, 'cta2')]
+  const slides = banners.map((banner, index) => <Art key={banner.id} banner={banner} storeUrl={store.base_url} sizes={SIZES[layout]} priority={index === 0} />)
+  const media = slides.length > 1 ? <Slides label="Destaques" items={slides} /> : slides[0]
+
+  if (layout === 'image')
+    return (
+      media && (
+        <Section settings={settings} className="hero hero-image" label="Destaques">
+          {media}
+        </Section>
+      )
+    )
 
   return (
-    // ponytail: sem troca automática (o `slider_delay` do editor), que pede JavaScript; cada marcador é um link para a arte dele.
-    <div className="hero-carousel" style={{ '--slides': banners.length } as CSSProperties}>
-      <div className="hero-slides" role="region" aria-label={LABELS.region} tabIndex={0}>
-        {banners.map((banner, index) => (
-          <div key={banner.id} id={`${id}-${index}`}>
-            {slides[index]}
-          </div>
-        ))}
+    <Section settings={settings} className="hero">
+      <div className="hero-in" data-layout={layout} data-height={settings.height} data-grid={settings.grid || undefined} data-media={media ? '' : undefined}>
+        <div className="hero-copy">
+          {settings.kicker && <p className="kicker kicker-live">{settings.kicker}</p>}
+          {settings.title && <h2 className="hero-title">{settings.title}</h2>}
+          {settings.text && <p className="hero-text">{settings.text}</p>}
+          {(actions[0] || actions[1]) && (
+            <div className="actions">
+              {actions[0] && <Button href={actions[0].href}>{actions[0].label}</Button>}
+              {actions[1] && (
+                <Button href={actions[1].href} ghost>
+                  {actions[1].label}
+                </Button>
+              )}
+            </div>
+          )}
+        </div>
+        {stats.length > 0 && (
+          <dl className="stats">
+            {stats.map((stat, index) => (
+              <div key={index}>
+                <dt>{stat.label}</dt>
+                <dd>{stat.value}</dd>
+              </div>
+            ))}
+          </dl>
+        )}
+        {media && <div className="hero-media frame">{media}</div>}
       </div>
-      <nav className="hero-nav" aria-label={LABELS.region}>
-        {banners.map((banner, index) => (
-          <a key={banner.id} href={`#${id}-${index}`} aria-label={fill(LABELS.slide, { index: index + 1, total: banners.length })} />
-        ))}
-      </nav>
-    </div>
+    </Section>
   )
 }

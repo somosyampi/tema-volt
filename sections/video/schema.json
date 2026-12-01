@@ -10,14 +10,81 @@
   ],
   "settings": [
     {
+      "id": "kicker",
+      "type": "text",
+      "label": "Sobretítulo"
+    },
+    {
       "id": "title",
       "type": "text",
       "label": "Título"
     },
     {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto"
+    },
+    {
       "id": "url",
       "type": "url",
       "label": "Link do vídeo no YouTube"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Disposição",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "wide",
+          "label": "Vídeo largo"
+        },
+        {
+          "value": "side",
+          "label": "Texto ao lado"
+        }
+      ],
+      "default": "wide"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em cima e embaixo",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "small",
+          "label": "Pequeno"
+        },
+        {
+          "value": "medium",
+          "label": "Médio"
+        },
+        {
+          "value": "large",
+          "label": "Grande"
+        }
+      ],
+      "default": "medium"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, segue o fundo da página."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
     }
   ]
 }

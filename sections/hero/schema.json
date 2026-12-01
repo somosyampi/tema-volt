@@ -7,10 +7,158 @@
   "limit": 1,
   "settings": [
     {
+      "id": "layout",
+      "type": "select",
+      "label": "Disposição",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "split",
+          "label": "Texto e imagem"
+        },
+        {
+          "value": "center",
+          "label": "Texto no centro"
+        },
+        {
+          "value": "image",
+          "label": "Só as imagens"
+        }
+      ],
+      "default": "split"
+    },
+    {
+      "id": "height",
+      "type": "select",
+      "label": "Altura",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "auto",
+          "label": "Conteúdo"
+        },
+        {
+          "value": "tall",
+          "label": "Alta"
+        }
+      ],
+      "default": "auto"
+    },
+    {
+      "id": "grid",
+      "type": "boolean",
+      "label": "Grade técnica no fundo",
+      "group": "Layout",
+      "default": true
+    },
+    {
+      "id": "kicker",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Texto",
+      "default": "Novidades em tecnologia"
+    },
+    {
+      "id": "title",
+      "type": "textarea",
+      "label": "Título",
+      "group": "Texto",
+      "help": "Cada linha do texto é uma linha do título.",
+      "default": "Tecnologia que\nacompanha o seu ritmo."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Texto",
+      "default": "Smartphones, notebooks, áudio e acessórios selecionados, com nota fiscal e entrega para todo o Brasil."
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Botão principal",
+      "group": "Botões",
+      "help": "Vazio, o botão não aparece.",
+      "default": "Ver novidades"
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão principal",
+      "group": "Botões",
+      "default": "/"
+    },
+    {
+      "id": "cta2_label",
+      "type": "text",
+      "label": "Botão secundário",
+      "group": "Botões",
+      "help": "Vazio, o botão não aparece.",
+      "default": "Ofertas do dia"
+    },
+    {
+      "id": "cta2_link",
+      "type": "url",
+      "label": "Link do botão secundário",
+      "group": "Botões",
+      "default": "/"
+    },
+    {
+      "id": "stats",
+      "type": "list",
+      "label": "Números em destaque",
+      "group": "Números",
+      "max": 4,
+      "fields": [
+        {
+          "id": "value",
+          "type": "text",
+          "label": "Número",
+          "placeholder": "12x"
+        },
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Legenda",
+          "placeholder": "sem juros no cartão"
+        }
+      ],
+      "default": [
+        {
+          "value": "12x",
+          "label": "sem juros no cartão"
+        },
+        {
+          "value": "24h",
+          "label": "para despachar"
+        },
+        {
+          "value": "7 dias",
+          "label": "para trocar"
+        }
+      ]
+    },
+    {
       "id": "banners",
       "type": "banners",
-      "label": "Banners",
+      "label": "Imagens",
+      "group": "Imagens",
       "max": 6
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, segue o fundo da página."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
     }
   ]
 }

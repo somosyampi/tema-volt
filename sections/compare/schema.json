@@ -1,0 +1,193 @@
+{
+  "name": "Comparativo",
+  "icon": "text-cta",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "kicker",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Comparativo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Compare e escolha o seu"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto"
+    },
+    {
+      "id": "products",
+      "type": "products",
+      "label": "Produtos",
+      "max": 4,
+      "help": "De 2 a 4 produtos, na ordem das colunas."
+    },
+    {
+      "id": "rows",
+      "type": "list",
+      "label": "Linhas",
+      "max": 12,
+      "help": "Sim e Não viram um sinal de certo e um traço.",
+      "fields": [
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Característica",
+          "placeholder": "Bateria"
+        },
+        {
+          "id": "value_1",
+          "type": "text",
+          "label": "Produto 1"
+        },
+        {
+          "id": "value_2",
+          "type": "text",
+          "label": "Produto 2"
+        },
+        {
+          "id": "value_3",
+          "type": "text",
+          "label": "Produto 3"
+        },
+        {
+          "id": "value_4",
+          "type": "text",
+          "label": "Produto 4"
+        }
+      ],
+      "default": [
+        {
+          "label": "Tela",
+          "value_1": "6,1 pol.",
+          "value_2": "6,7 pol.",
+          "value_3": "6,9 pol."
+        },
+        {
+          "label": "Armazenamento",
+          "value_1": "128 GB",
+          "value_2": "256 GB",
+          "value_3": "512 GB"
+        },
+        {
+          "label": "Bateria",
+          "value_1": "4.000 mAh",
+          "value_2": "5.000 mAh",
+          "value_3": "5.500 mAh"
+        },
+        {
+          "label": "Câmera principal",
+          "value_1": "48 MP",
+          "value_2": "50 MP",
+          "value_3": "200 MP"
+        },
+        {
+          "label": "5G",
+          "value_1": "Não",
+          "value_2": "Sim",
+          "value_3": "Sim"
+        },
+        {
+          "label": "Carregador na caixa",
+          "value_1": "Sim",
+          "value_2": "Sim",
+          "value_3": "Não"
+        }
+      ]
+    },
+    {
+      "id": "highlight",
+      "type": "select",
+      "label": "Produto em destaque",
+      "group": "Destaque",
+      "display": "buttons",
+      "options": [
+        {
+          "value": 0,
+          "label": "Nenhum"
+        },
+        {
+          "value": 1,
+          "label": "1"
+        },
+        {
+          "value": 2,
+          "label": "2"
+        },
+        {
+          "value": 3,
+          "label": "3"
+        },
+        {
+          "value": 4,
+          "label": "4"
+        }
+      ],
+      "default": 2
+    },
+    {
+      "id": "highlight_label",
+      "type": "text",
+      "label": "Selo do destaque",
+      "group": "Destaque",
+      "default": "Mais escolhido"
+    },
+    {
+      "id": "show_price",
+      "type": "boolean",
+      "label": "Preço",
+      "group": "Destaque",
+      "default": true
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em cima e embaixo",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "small",
+          "label": "Pequeno"
+        },
+        {
+          "value": "medium",
+          "label": "Médio"
+        },
+        {
+          "value": "large",
+          "label": "Grande"
+        }
+      ],
+      "default": "medium"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, segue o fundo da página."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
+    }
+  ]
+}

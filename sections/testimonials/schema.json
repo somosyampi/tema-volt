@@ -10,10 +10,16 @@
   ],
   "settings": [
     {
+      "id": "kicker",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Avaliações reais"
+    },
+    {
       "id": "title",
       "type": "text",
       "label": "Título",
-      "default": "Quem comprou, recomenda"
+      "default": "Quem comprou, aprova"
     },
     {
       "id": "reviews",
@@ -24,11 +30,51 @@
     {
       "id": "visible",
       "type": "number",
-      "label": "Visíveis por vez",
-      "min": 1,
+      "label": "Visíveis por vez no computador",
+      "group": "Layout",
+      "min": 2,
       "max": 4,
       "step": 1,
-      "default": 4
+      "default": 3
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em cima e embaixo",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "small",
+          "label": "Pequeno"
+        },
+        {
+          "value": "medium",
+          "label": "Médio"
+        },
+        {
+          "value": "large",
+          "label": "Grande"
+        }
+      ],
+      "default": "medium"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, segue o fundo da página."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
     }
   ]
 }
