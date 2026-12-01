@@ -26,13 +26,13 @@ export function payment({ payment_methods }: Store) {
   return [pix ? `${pix}% off no Pix` : null, installments && installments > 1 ? `Até ${installments}x sem juros` : null].filter(Boolean)
 }
 
-type SectionAttrs = { settings: Settings; className: string; children: ReactNode; label?: string; style?: CSSProperties }
+type SectionAttrs = { settings: Settings; className: string; children: ReactNode; label?: string; style?: CSSProperties; under?: boolean }
 
-export function Section({ settings, className, children, label, style }: SectionAttrs) {
+export function Section({ settings, className, children, label, style, under }: SectionAttrs) {
   const colors = { '--s-bg': settings.background ?? undefined, '--s-text': settings.text_color ?? undefined, ...style } as CSSProperties
 
   return (
-    <section className={`s ${className}`} data-pad={settings.padding ?? undefined} data-tone={settings.background || settings.text_color ? '' : undefined} style={colors} aria-label={label}>
+    <section className={`s ${className}`} data-pad={settings.padding ?? undefined} data-tone={settings.background || settings.text_color ? '' : undefined} data-under={under || undefined} style={colors} aria-label={label}>
       {children}
     </section>
   )

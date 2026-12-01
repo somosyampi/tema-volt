@@ -8,57 +8,18 @@
   "static": true,
   "settings": [
     {
-      "id": "logo_position",
-      "type": "select",
-      "label": "Logo",
-      "group": "Layout",
-      "display": "buttons",
-      "options": [
-        {
-          "value": "left",
-          "label": "À esquerda"
-        },
-        {
-          "value": "center",
-          "label": "No centro"
-        }
-      ],
-      "default": "left"
-    },
-    {
-      "id": "menu_style",
-      "type": "select",
-      "label": "Menu no computador",
-      "group": "Layout",
-      "display": "buttons",
-      "options": [
-        {
-          "value": "bar",
-          "label": "Barra de categorias"
-        },
-        {
-          "value": "button",
-          "label": "Botão de categorias"
-        }
-      ],
-      "default": "bar",
-      "help": "No celular, as categorias abrem sempre num painel."
-    },
-    {
       "id": "menu_label",
       "type": "text",
       "label": "Texto do botão de categorias",
-      "group": "Layout",
+      "group": "Menu",
       "default": "Categorias",
-      "visible_if": {
-        "menu_style": "button"
-      }
+      "help": "Usado no estilo compacto do cabeçalho, escolhido nas configurações do tema."
     },
     {
       "id": "menu_icons",
       "type": "boolean",
       "label": "Ícones nas categorias",
-      "group": "Layout",
+      "group": "Menu",
       "help": "Escolhidos pelo nome de cada categoria.",
       "default": true
     },

@@ -168,58 +168,33 @@
     "display": "buttons"
   },
   {
-    "id": "header_background",
-    "type": "color",
-    "label": "Cabeçalho: fundo",
-    "group": "Cabeçalho, rodapé e aviso",
-    "css": "--c-header",
-    "help": "Vazio, segue a cor da superfície."
-  },
-  {
-    "id": "header_text",
-    "type": "color",
-    "label": "Cabeçalho: texto",
-    "group": "Cabeçalho, rodapé e aviso",
-    "css": "--c-header-text",
-    "help": "Vazio, segue a cor do texto."
-  },
-  {
-    "id": "footer_background",
-    "type": "color",
-    "label": "Rodapé: fundo",
-    "group": "Cabeçalho, rodapé e aviso",
-    "default": "#0b1220",
-    "css": "--c-footer"
-  },
-  {
-    "id": "footer_text",
-    "type": "color",
-    "label": "Rodapé: texto",
-    "group": "Cabeçalho, rodapé e aviso",
-    "default": "#dfe5ee",
-    "css": "--c-footer-text"
-  },
-  {
-    "id": "notice_background",
-    "type": "color",
-    "label": "Barra de aviso: fundo",
-    "group": "Cabeçalho, rodapé e aviso",
-    "css": "--c-notice",
-    "help": "Vazio, segue a cor do texto. Cada barra de aviso também pode ter as próprias cores."
-  },
-  {
-    "id": "notice_text",
-    "type": "color",
-    "label": "Barra de aviso: texto",
-    "group": "Cabeçalho, rodapé e aviso",
-    "css": "--c-notice-text",
-    "help": "Vazio, segue a cor do fundo da página."
+    "id": "header_layout",
+    "type": "select",
+    "label": "Estilo",
+    "group": "Cabeçalho",
+    "display": "dropdown",
+    "options": [
+      {
+        "value": "bar",
+        "label": "Logo à esquerda e barra de categorias"
+      },
+      {
+        "value": "center",
+        "label": "Logo no centro e categorias embaixo"
+      },
+      {
+        "value": "panel",
+        "label": "Compacto, com botão de categorias"
+      }
+    ],
+    "default": "bar",
+    "help": "No celular, as categorias abrem sempre pelo botão do menu."
   },
   {
     "id": "header_position",
     "type": "select",
     "label": "Cabeçalho ao rolar",
-    "group": "Cabeçalho, rodapé e aviso",
+    "group": "Cabeçalho",
     "options": [
       {
         "value": "sticky",
@@ -233,6 +208,110 @@
     "default": "sticky",
     "css": "--header-position",
     "display": "buttons"
+  },
+  {
+    "id": "header_transparent",
+    "type": "boolean",
+    "label": "Transparente sobre o banner principal",
+    "group": "Cabeçalho",
+    "default": false,
+    "help": "Na página inicial, quando o banner principal é a primeira seção. Fica sólido ao rolar."
+  },
+  {
+    "id": "header_overlay_text",
+    "type": "color",
+    "label": "Texto do cabeçalho transparente",
+    "group": "Cabeçalho",
+    "css": "--c-header-overlay",
+    "help": "Vazio, segue a cor do texto. Use uma cor clara sobre um banner escuro."
+  },
+  {
+    "id": "menu_mobile",
+    "type": "select",
+    "label": "Menu no celular",
+    "group": "Cabeçalho",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "drawer",
+        "label": "Gaveta lateral"
+      },
+      {
+        "value": "full",
+        "label": "Tela cheia"
+      }
+    ],
+    "default": "drawer"
+  },
+  {
+    "id": "header_background",
+    "type": "color",
+    "label": "Cabeçalho: fundo",
+    "group": "Cabeçalho",
+    "css": "--c-header",
+    "help": "Vazio, segue a cor da superfície."
+  },
+  {
+    "id": "header_text",
+    "type": "color",
+    "label": "Cabeçalho: texto",
+    "group": "Cabeçalho",
+    "css": "--c-header-text",
+    "help": "Vazio, segue a cor do texto."
+  },
+  {
+    "id": "notice_background",
+    "type": "color",
+    "label": "Barra de aviso: fundo",
+    "group": "Barra de aviso",
+    "css": "--c-notice",
+    "help": "Vazio, segue a cor do texto. Cada barra de aviso também pode ter as próprias cores."
+  },
+  {
+    "id": "notice_text",
+    "type": "color",
+    "label": "Barra de aviso: texto",
+    "group": "Barra de aviso",
+    "css": "--c-notice-text",
+    "help": "Vazio, segue a cor do fundo da página."
+  },
+  {
+    "id": "footer_layout",
+    "type": "select",
+    "label": "Estilo",
+    "group": "Rodapé",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "columns",
+        "label": "Colunas"
+      },
+      {
+        "value": "center",
+        "label": "Centralizado"
+      },
+      {
+        "value": "brand",
+        "label": "Marca grande"
+      }
+    ],
+    "default": "columns"
+  },
+  {
+    "id": "footer_background",
+    "type": "color",
+    "label": "Rodapé: fundo",
+    "group": "Rodapé",
+    "default": "#0b1220",
+    "css": "--c-footer"
+  },
+  {
+    "id": "footer_text",
+    "type": "color",
+    "label": "Rodapé: texto",
+    "group": "Rodapé",
+    "default": "#dfe5ee",
+    "css": "--c-footer-text"
   },
   {
     "id": "logo_width",

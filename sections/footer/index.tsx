@@ -14,8 +14,9 @@ const NETWORKS = [
 
 const cnpj = (digits: string) => digits.replace(/^(\d{2})(\d{3})(\d{3})(\d{4})(\d{2})$/, '$1.$2.$3/$4-$5')
 
-export default function Footer({ settings, store }: Props) {
+export default function Footer({ settings, store, model }: Props) {
   const { company } = store
+  const layout = (model.settings.footer_layout as string) ?? 'columns'
   const about = settings.about || store.description
   const profiles = NETWORKS.filter(([network]) => settings[network] && company.social[`${network}_url`])
   const whatsapp = settings.whatsapp && company.whatsapp?.number ? company.whatsapp : null
@@ -24,10 +25,10 @@ export default function Footer({ settings, store }: Props) {
   const legal = [company.razao_social, company.cnpj && `CNPJ ${cnpj(company.cnpj)}`, company.address.full_address].filter(Boolean)
 
   return (
-    <footer className="ft">
+    <footer className="ft" data-layout={layout}>
       <div className="ft-in">
         <div className="ft-brand">
-          <p className="ft-name">{store.name}</p>
+          {layout !== 'brand' && <p className="ft-name">{store.name}</p>}
           {about && <p className="ft-about">{about}</p>}
           {profiles.length > 0 && (
             <ul className="ft-social" aria-label="Redes sociais">
@@ -93,6 +94,8 @@ export default function Footer({ settings, store }: Props) {
           </div>
         )}
       </div>
+
+      {layout === 'brand' && <p className="ft-mark">{store.name}</p>}
 
       <div className="ft-base">
         {settings.show_payments && store.payments.length > 0 && (

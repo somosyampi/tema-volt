@@ -4,25 +4,26 @@ import { Slides } from '../../src/slides'
 
 const SIZES: Record<string, string> = { split: '(min-width: 1000px) 50vw, 100vw', center: '(min-width: 1320px) 1240px, 100vw', image: '100vw' }
 
-export default function Hero({ settings, store, preview }: Props) {
+export default function Hero({ id, settings, store, model, preview }: Props) {
   const layout: string = settings.layout
   const banners: Banner[] = settings.banners.length || !preview || layout !== 'image' ? settings.banners : [exampleBanner(-1)]
   const stats = (settings.stats as Settings[]).filter((stat) => stat.value || stat.label)
   const actions = [cta(settings, store.base_url), cta(settings, store.base_url, 'cta2')]
   const slides = banners.map((banner, index) => <Art key={banner.id} banner={banner} storeUrl={store.base_url} sizes={SIZES[layout]} priority={index === 0} />)
   const media = slides.length > 1 ? <Slides label="Destaques" items={slides} /> : slides[0]
+  const under = model.settings.header_transparent === true && model.page === 'home' && model.sections[0]?.id === id
 
   if (layout === 'image')
     return (
       media && (
-        <Section settings={settings} className="hero hero-image" label="Destaques">
+        <Section settings={settings} className="hero hero-image" label="Destaques" under={under}>
           {media}
         </Section>
       )
     )
 
   return (
-    <Section settings={settings} className="hero">
+    <Section settings={settings} className="hero" under={under}>
       <div className="hero-in" data-layout={layout} data-height={settings.height} data-grid={settings.grid || undefined} data-media={media ? '' : undefined}>
         <div className="hero-copy">
           {settings.kicker && <p className="kicker kicker-live">{settings.kicker}</p>}
