@@ -13,7 +13,7 @@ export default function Shelf({ settings, model, preview }: Props) {
           <div className="wrap">
             <Head {...head} />
             <ExampleCards count={settings.columns} style={model.settings.card_style} />
-            <Hint>Escolha uma coleção para mostrar os produtos dela.</Hint>
+            <Hint>{collection ? 'Esta coleção ainda não tem produtos.' : 'Escolha uma coleção para mostrar os produtos dela.'}</Hint>
           </div>
         </Section>
       )
