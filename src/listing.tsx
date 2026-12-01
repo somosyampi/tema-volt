@@ -67,7 +67,8 @@ type Props = { listing: ListingPage; store: Store; model: Model; settings: Setti
 export function ListingView({ listing, store, model, settings, title, empty, after }: Props) {
   const { state, base, extra, total, pages, products } = listing
   const href = (next: ListingState) => listingHref(base, next, extra)
-  const facets = settings.filters === 'hidden' ? [] : listing.facets
+  const filters = (model.settings.listing_filters as string) ?? 'sidebar'
+  const facets = filters === 'hidden' ? [] : listing.facets
   const filtering = Object.values(state.filters ?? {}).flat().length
   const options: [Sort | undefined, string][] = [[undefined, 'Relevância'], ...ORDER.filter((sort) => settings[`sort_${sort}`]).map((sort): [Sort, string] => [sort, SORTS[sort]])]
   const current = options.find(([sort]) => sort === state.sort_by)?.[1] ?? options[0][1]
@@ -76,7 +77,7 @@ export function ListingView({ listing, store, model, settings, title, empty, aft
   const siblings = settings.show_subcategories ? (parent?.children?.data ?? []) : []
 
   return (
-    <div className="page lst" data-filters={settings.filters} data-facets={facets.length > 0 || undefined} style={{ '--cols': settings.columns, '--cols-side': Math.max(2, settings.columns - 1), '--cols-m': settings.columns_mobile } as CSSProperties}>
+    <div className="page lst" data-filters={filters} data-facets={facets.length > 0 || undefined} style={{ '--cols': settings.columns, '--cols-side': Math.max(2, settings.columns - 1), '--cols-m': settings.columns_mobile } as CSSProperties}>
       <header className="lst-head">
         {settings.show_breadcrumbs && <Crumbs trail={found?.parent ? [{ name: found.parent.name, href: `/${found.parent.slug}` }] : []} current={title} siteUrl={model.siteUrl} />}
         <div className="lst-title">
