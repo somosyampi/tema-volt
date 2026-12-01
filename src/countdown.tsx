@@ -10,8 +10,11 @@ function deadline(mode: string, end: string | null, now: number) {
   if (mode === 'daily') return (Math.floor((now + BRASILIA) / DAY) + 1) * DAY - BRASILIA
   const found = end?.trim().match(/^(\d{4})-(\d{2})-(\d{2})(?:[ T](\d{2}):(\d{2}))?$/)
   if (!found) return null
-  const [, year, month, day, hour = '23', minute = '59'] = found
-  return Date.UTC(Number(year), Number(month) - 1, Number(day), Number(hour), Number(minute)) - BRASILIA
+  const [year, month, day, hour, minute] = found.slice(1).map((part, index) => Number(part ?? (index === 3 ? 23 : 59)))
+  const time = new Date(Date.UTC(year, month - 1, day, hour, minute))
+  // O Date.UTC aceita 30/02 e 25:00 e os leva adiante no calendário: a data que não volta igual veio digitada errada.
+  if (time.getUTCMonth() !== month - 1 || time.getUTCDate() !== day || time.getUTCHours() !== hour || time.getUTCMinutes() !== minute) return null
+  return time.getTime() - BRASILIA
 }
 
 const LABELS = { days: 'dias', hours: 'horas', minutes: 'min', seconds: 'seg', over: 'Oferta encerrada' }
