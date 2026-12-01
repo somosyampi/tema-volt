@@ -25,7 +25,7 @@ export default function ProductMain({ settings, store, model }: Props) {
   const sheetTitle = settings.specifications_title || 'Ficha técnica'
   const shipping = settings.show_shipping && (
     <div className="prose">
-      <p>O frete e o prazo de entrega são calculados no carrinho, a partir do seu CEP.</p>
+      <p>O frete e o prazo de entrega são calculados no checkout, a partir do seu CEP.</p>
       {store.pages.length > 0 && (
         <ul>
           {store.pages.map((page) => (

@@ -65,7 +65,7 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "O prazo e o valor do frete aparecem no carrinho, assim que você informa o CEP. O pedido é despachado depois da confirmação do pagamento."
+                  "text": "O prazo e o valor do frete aparecem no checkout, assim que você informa o CEP. O pedido é despachado depois da confirmação do pagamento."
                 }
               ]
             }
