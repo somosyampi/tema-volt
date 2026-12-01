@@ -29,27 +29,27 @@
     "images": [
       {
         "src": "catalogo/inicio-computador.webp",
-        "alt": "Página inicial no computador, com o banner principal e os números em destaque"
+        "alt": "Página inicial no computador, no preset Claro, com o banner principal e os números em destaque"
       },
       {
         "src": "catalogo/inicio-celular.webp",
-        "alt": "Página inicial no celular"
+        "alt": "Página inicial no celular, no preset Claro"
       },
       {
         "src": "catalogo/produto-computador.webp",
-        "alt": "Página de produto no computador, com fotos, numeração e garantias da compra"
+        "alt": "Página de produto no preset Grafite com lima, com o cabeçalho compacto, as miniaturas embaixo e a descrição em acordeão"
       },
       {
         "src": "catalogo/produto-celular.webp",
-        "alt": "Página de produto no celular, com a barra de compra fixa"
+        "alt": "Página de produto no celular, no preset Grafite com lima, com a barra de compra fixa"
       },
       {
         "src": "catalogo/categoria-computador.webp",
-        "alt": "Categoria Bolsas no computador, com subcategorias e ordenação"
+        "alt": "Categoria Bolsas no preset Escuro, com o logo no centro, a barra de categorias e os cards em vitrine"
       },
       {
         "src": "catalogo/categoria-celular.webp",
-        "alt": "Categoria Bolsas no celular"
+        "alt": "Categoria Bolsas no celular, no preset Escuro"
       }
     ]
   }
