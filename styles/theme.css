@@ -1013,7 +1013,7 @@ button {
 }
 
 @supports (animation-timeline: scroll()) {
-  .hd[data-transparent] {
+  :root:has(.hero[data-under]) .hd[data-transparent] {
     margin-bottom: calc(-1 * var(--hd-h));
     border-bottom-color: transparent;
     background: transparent;
@@ -1023,7 +1023,7 @@ button {
     animation-range: 0 96px;
   }
 
-  .hd[data-transparent] .search {
+  :root:has(.hero[data-under]) .hd[data-transparent] .search {
     background: color-mix(in srgb, var(--c-header, var(--c-surface)) 82%, transparent);
     color: var(--c-header-text, var(--c-text));
     backdrop-filter: blur(8px);

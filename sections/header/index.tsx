@@ -14,10 +14,9 @@ export default function Header({ settings, store, model }: Props) {
   const links = (settings.links as Settings[]).filter((link) => link.label && link.link)
   const icons = settings.menu_icons !== false
   const layout = (model.settings.header_layout as string) ?? 'bar'
-  const over = model.settings.header_transparent === true && model.page === 'home' && model.sections[0]?.type === 'hero'
 
   return (
-    <header className="hd" data-layout={layout} data-menu-mobile={model.settings.menu_mobile} data-transparent={over || undefined}>
+    <header className="hd" data-layout={layout} data-menu-mobile={model.settings.menu_mobile} data-transparent={model.settings.header_transparent === true || undefined}>
       <div className="hd-bar">
         <button className="icon-button hd-open" popoverTarget="menu" aria-label="Abrir menu">
           <MenuIcon />
