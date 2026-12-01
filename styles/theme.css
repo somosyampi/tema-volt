@@ -4845,6 +4845,34 @@ button.gallery-main:enabled {
   font-size: 13px;
 }
 
+.drawer[data-variant='modal'] {
+  inset: 0;
+  width: min(calc(100vw - 32px), 560px);
+  height: fit-content;
+  max-height: min(720px, calc(100dvh - 48px));
+  margin: auto;
+  border: 1px solid var(--c-line);
+  border-radius: var(--r);
+  box-shadow: var(--shadow);
+  transition:
+    opacity 0.2s ease,
+    scale 0.2s ease;
+}
+
+.drawer[data-variant='modal'] .drawer-panel {
+  height: auto;
+  max-height: inherit;
+  padding: 18px 24px 24px;
+}
+
+@starting-style {
+  .drawer[data-variant='modal'][open] {
+    opacity: 0;
+    scale: 0.96;
+    translate: 0 0;
+  }
+}
+
 .drawer[data-variant='dropdown'] {
   inset: 76px 16px auto auto;
   width: min(calc(100vw - 32px), 400px);

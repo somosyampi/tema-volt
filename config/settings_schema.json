@@ -841,13 +841,17 @@
   {
     "id": "cart_layout",
     "type": "select",
-    "label": "Formato",
+    "label": "Estilo",
     "group": "Carrinho",
     "display": "buttons",
     "options": [
       {
         "value": "drawer",
-        "label": "Lateral"
+        "label": "Gaveta lateral"
+      },
+      {
+        "value": "modal",
+        "label": "Janela central"
       },
       {
         "value": "dropdown",
@@ -855,7 +859,7 @@
       }
     ],
     "default": "drawer",
-    "help": "Lateral abre de lado, melhor no celular; flutuante desce do ícone do carrinho."
+    "help": "A gaveta abre de lado; a janela, no meio da tela; o flutuante desce do ícone do carrinho."
   },
   {
     "id": "cart_item_savings",
