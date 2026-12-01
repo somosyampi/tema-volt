@@ -2841,19 +2841,44 @@ a.brand:hover .brand-name {
   object-fit: cover;
 }
 
+.video summary::before,
 .video summary::after {
   position: relative;
-  width: 72px;
-  height: 72px;
-  border-radius: 50%;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9.5 7v10l8-5z' fill='white'/%3E%3C/svg%3E") center / 36px no-repeat var(--c-accent);
-  box-shadow: 0 0 0 10px color-mix(in srgb, var(--c-accent) 25%, transparent);
+  grid-area: 1 / 1;
   content: '';
   transition: scale 0.2s;
 }
 
+.video summary::before {
+  z-index: 1;
+  width: 20px;
+  height: 22px;
+  background: var(--c-on-accent);
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+  translate: 3px 0;
+}
+
+.video summary::after {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--c-accent);
+  box-shadow: 0 0 0 10px color-mix(in srgb, var(--c-accent) 25%, transparent);
+}
+
+.video summary:hover::before,
 .video summary:hover::after {
   scale: 1.06;
+}
+
+.video summary:focus-visible {
+  outline: none;
+}
+
+.video summary:focus-visible::after {
+  box-shadow:
+    0 0 0 4px var(--c-on-accent),
+    0 0 0 7px var(--c-accent);
 }
 
 .video[open] summary {
