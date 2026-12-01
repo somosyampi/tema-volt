@@ -1,0 +1,125 @@
+{
+  "name": "Vitrine de coleção",
+  "icon": "collections-grid",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "kicker",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Mais vendidos"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "help": "Vazio, vale o nome da coleção."
+    },
+    {
+      "id": "collection",
+      "type": "collection",
+      "label": "Coleção",
+      "products": 12
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Disposição",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "grid",
+          "label": "Grade"
+        },
+        {
+          "value": "carousel",
+          "label": "Carrossel"
+        }
+      ],
+      "default": "carousel"
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Produtos por linha no computador",
+      "group": "Layout",
+      "min": 3,
+      "max": 5,
+      "step": 1,
+      "default": 4
+    },
+    {
+      "id": "grid_style",
+      "type": "select",
+      "label": "Disposição dos cards",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "cards",
+          "label": "Separados"
+        },
+        {
+          "value": "lines",
+          "label": "Grade técnica"
+        }
+      ],
+      "default": "cards",
+      "help": "Na grade técnica, os cards dividem as linhas, como numa planilha."
+    },
+    {
+      "id": "link_label",
+      "type": "text",
+      "label": "Texto do link para a coleção",
+      "group": "Layout",
+      "help": "Vazio, o link não aparece.",
+      "default": "Ver tudo"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em cima e embaixo",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "small",
+          "label": "Pequeno"
+        },
+        {
+          "value": "medium",
+          "label": "Médio"
+        },
+        {
+          "value": "large",
+          "label": "Grande"
+        }
+      ],
+      "default": "medium"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, segue o fundo da página."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
+    }
+  ]
+}

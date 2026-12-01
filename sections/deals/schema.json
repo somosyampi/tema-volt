@@ -1,0 +1,138 @@
+{
+  "name": "Ofertas com contagem",
+  "icon": "megaphone",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "kicker",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Oferta do dia"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Ofertas relâmpago"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "default": "Preços especiais por tempo limitado. Quando o relógio zerar, as ofertas mudam."
+    },
+    {
+      "id": "mode",
+      "type": "select",
+      "label": "Contagem",
+      "group": "Contagem",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "daily",
+          "label": "Até o fim do dia"
+        },
+        {
+          "value": "date",
+          "label": "Até uma data"
+        },
+        {
+          "value": "none",
+          "label": "Só o selo"
+        }
+      ],
+      "default": "daily",
+      "help": "O fim do dia e a data seguem o horário de Brasília."
+    },
+    {
+      "id": "end",
+      "type": "text",
+      "label": "Termina em",
+      "group": "Contagem",
+      "help": "Ano, mês e dia, e a hora se quiser: 2026-12-31 23:59.",
+      "placeholder": "2026-12-31 23:59",
+      "visible_if": {
+        "mode": "date"
+      }
+    },
+    {
+      "id": "timer_label",
+      "type": "text",
+      "label": "Texto do relógio",
+      "group": "Contagem",
+      "default": "Termina em"
+    },
+    {
+      "id": "badge",
+      "type": "text",
+      "label": "Selo",
+      "group": "Contagem",
+      "help": "Vazio, o selo não aparece.",
+      "default": "Só hoje"
+    },
+    {
+      "id": "collection",
+      "type": "collection",
+      "label": "Coleção em oferta",
+      "products": 8
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "help": "Vazio, o botão não aparece.",
+      "default": "Ver todas as ofertas"
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "default": "/"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em cima e embaixo",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "small",
+          "label": "Pequeno"
+        },
+        {
+          "value": "medium",
+          "label": "Médio"
+        },
+        {
+          "value": "large",
+          "label": "Grande"
+        }
+      ],
+      "default": "medium"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, segue o fundo da página."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
+    }
+  ]
+}

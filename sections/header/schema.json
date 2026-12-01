@@ -1,0 +1,75 @@
+{
+  "name": "Cabeçalho",
+  "icon": "header",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "menu_label",
+      "type": "text",
+      "label": "Texto do botão de categorias",
+      "group": "Menu",
+      "default": "Categorias",
+      "help": "Usado no estilo compacto do cabeçalho, escolhido nas configurações do tema."
+    },
+    {
+      "id": "menu_icons",
+      "type": "boolean",
+      "label": "Ícones nas categorias",
+      "group": "Menu",
+      "help": "Escolhidos pelo nome de cada categoria.",
+      "default": true
+    },
+    {
+      "id": "promotions",
+      "type": "boolean",
+      "label": "Promoções no menu",
+      "group": "Menu",
+      "default": true
+    },
+    {
+      "id": "links",
+      "type": "list",
+      "label": "Links extras",
+      "group": "Menu",
+      "max": 4,
+      "fields": [
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Texto"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "default": []
+    },
+    {
+      "id": "search_placeholder",
+      "type": "text",
+      "label": "Texto do campo",
+      "group": "Busca",
+      "default": "Buscar produtos, marcas e categorias"
+    },
+    {
+      "id": "search_complete",
+      "type": "boolean",
+      "label": "Sugestões enquanto digita",
+      "group": "Busca",
+      "default": true
+    },
+    {
+      "id": "search_popular",
+      "type": "boolean",
+      "label": "Mais buscados ao clicar no campo",
+      "group": "Busca",
+      "default": true
+    }
+  ]
+}

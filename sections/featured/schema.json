@@ -1,0 +1,108 @@
+{
+  "name": "Produtos em destaque",
+  "icon": "image-banner-marketing",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "kicker",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Escolhidos a dedo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Em destaque esta semana"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto"
+    },
+    {
+      "id": "products",
+      "type": "products",
+      "label": "Produtos",
+      "max": 9
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Disposição",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "bento",
+          "label": "Destaque grande"
+        },
+        {
+          "value": "grid",
+          "label": "Grade"
+        }
+      ],
+      "default": "bento",
+      "help": "No destaque grande, o primeiro produto ocupa o dobro do espaço; 5 ou 9 produtos completam a grade."
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do link",
+      "group": "Layout",
+      "help": "Vazio, o link não aparece."
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link",
+      "group": "Layout",
+      "default": "/"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em cima e embaixo",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "small",
+          "label": "Pequeno"
+        },
+        {
+          "value": "medium",
+          "label": "Médio"
+        },
+        {
+          "value": "large",
+          "label": "Grande"
+        }
+      ],
+      "default": "medium"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, segue o fundo da página."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
+    }
+  ]
+}

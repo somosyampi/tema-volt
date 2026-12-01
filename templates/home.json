@@ -1,0 +1,36 @@
+{
+  "sections": [
+    {
+      "id": "hero",
+      "type": "hero"
+    },
+    {
+      "id": "categorias",
+      "type": "categories"
+    },
+    {
+      "id": "vitrine",
+      "type": "shelf"
+    },
+    {
+      "id": "ofertas",
+      "type": "deals"
+    },
+    {
+      "id": "destaques",
+      "type": "specs"
+    },
+    {
+      "id": "comparativo",
+      "type": "compare"
+    },
+    {
+      "id": "beneficios",
+      "type": "perks"
+    },
+    {
+      "id": "duvidas",
+      "type": "faq"
+    }
+  ]
+}

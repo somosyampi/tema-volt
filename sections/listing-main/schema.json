@@ -1,0 +1,115 @@
+{
+  "name": "Vitrine",
+  "icon": "collections-grid",
+  "pages": [
+    "listing"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "show_breadcrumbs",
+      "type": "boolean",
+      "label": "Trilha de navegação",
+      "group": "Topo",
+      "default": true
+    },
+    {
+      "id": "show_count",
+      "type": "boolean",
+      "label": "Quantidade de produtos",
+      "group": "Topo",
+      "default": true
+    },
+    {
+      "id": "show_subcategories",
+      "type": "boolean",
+      "label": "Atalhos para as subcategorias",
+      "group": "Topo",
+      "help": "Nas páginas de categoria que têm subcategorias.",
+      "default": true
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Produtos por linha no computador",
+      "group": "Produtos",
+      "help": "Com os filtros na lateral, uma coluna a menos.",
+      "min": 2,
+      "max": 5,
+      "step": 1,
+      "default": 4
+    },
+    {
+      "id": "columns_mobile",
+      "type": "number",
+      "label": "Produtos por linha no celular",
+      "group": "Produtos",
+      "min": 1,
+      "max": 2,
+      "step": 1,
+      "default": 2
+    },
+    {
+      "id": "grid_style",
+      "type": "select",
+      "label": "Disposição dos cards",
+      "group": "Produtos",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "cards",
+          "label": "Separados"
+        },
+        {
+          "value": "lines",
+          "label": "Grade técnica"
+        }
+      ],
+      "default": "cards",
+      "help": "Na grade técnica, os cards dividem as linhas, como numa planilha."
+    },
+    {
+      "id": "sort_best_sellers",
+      "type": "boolean",
+      "label": "Mais vendidos",
+      "group": "Ordenações",
+      "default": true
+    },
+    {
+      "id": "sort_newest",
+      "type": "boolean",
+      "label": "Novidades",
+      "group": "Ordenações",
+      "default": true
+    },
+    {
+      "id": "sort_rating",
+      "type": "boolean",
+      "label": "Melhor avaliação",
+      "group": "Ordenações",
+      "default": true
+    },
+    {
+      "id": "sort_lowest_price",
+      "type": "boolean",
+      "label": "Menor preço",
+      "group": "Ordenações",
+      "default": true
+    },
+    {
+      "id": "sort_highest_price",
+      "type": "boolean",
+      "label": "Maior preço",
+      "group": "Ordenações",
+      "default": true
+    },
+    {
+      "id": "show_description",
+      "type": "boolean",
+      "label": "Descrição da categoria ou coleção",
+      "group": "Descrição",
+      "help": "No fim da primeira página.",
+      "default": true
+    }
+  ]
+}

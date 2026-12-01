@@ -1,0 +1,241 @@
+{
+  "name": "Categorias com ícones",
+  "icon": "grid-2-plus",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "kicker",
+      "type": "text",
+      "label": "Sobretítulo",
+      "default": "Navegue por categoria"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "default": "Encontre o que você procura"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Categorias",
+      "max": 16,
+      "help": "Vazia, mostra as categorias principais da loja.",
+      "fields": [
+        {
+          "id": "category",
+          "type": "category",
+          "label": "Categoria"
+        },
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "display": "images",
+          "options": [
+            {
+              "value": "auto",
+              "label": "Automático",
+              "image": "/icons/auto.svg"
+            },
+            {
+              "value": "smartphone",
+              "label": "Celular",
+              "image": "/icons/smartphone.svg"
+            },
+            {
+              "value": "laptop",
+              "label": "Notebook",
+              "image": "/icons/laptop.svg"
+            },
+            {
+              "value": "tablet",
+              "label": "Tablet",
+              "image": "/icons/tablet.svg"
+            },
+            {
+              "value": "monitor",
+              "label": "Monitor e computador",
+              "image": "/icons/monitor.svg"
+            },
+            {
+              "value": "tv",
+              "label": "TV",
+              "image": "/icons/tv.svg"
+            },
+            {
+              "value": "headphones",
+              "label": "Fone e áudio",
+              "image": "/icons/headphones.svg"
+            },
+            {
+              "value": "speaker",
+              "label": "Caixa de som",
+              "image": "/icons/speaker.svg"
+            },
+            {
+              "value": "watch",
+              "label": "Relógio inteligente",
+              "image": "/icons/watch.svg"
+            },
+            {
+              "value": "camera",
+              "label": "Câmera",
+              "image": "/icons/camera.svg"
+            },
+            {
+              "value": "gamepad",
+              "label": "Games",
+              "image": "/icons/gamepad.svg"
+            },
+            {
+              "value": "keyboard",
+              "label": "Teclado",
+              "image": "/icons/keyboard.svg"
+            },
+            {
+              "value": "mouse",
+              "label": "Mouse",
+              "image": "/icons/mouse.svg"
+            },
+            {
+              "value": "cable",
+              "label": "Cabos e carregadores",
+              "image": "/icons/cable.svg"
+            },
+            {
+              "value": "battery",
+              "label": "Bateria e energia",
+              "image": "/icons/battery.svg"
+            },
+            {
+              "value": "chip",
+              "label": "Hardware",
+              "image": "/icons/chip.svg"
+            },
+            {
+              "value": "storage",
+              "label": "Armazenamento",
+              "image": "/icons/storage.svg"
+            },
+            {
+              "value": "wifi",
+              "label": "Redes e Wi-Fi",
+              "image": "/icons/wifi.svg"
+            },
+            {
+              "value": "printer",
+              "label": "Impressora",
+              "image": "/icons/printer.svg"
+            },
+            {
+              "value": "lightbulb",
+              "label": "Casa inteligente",
+              "image": "/icons/lightbulb.svg"
+            },
+            {
+              "value": "drone",
+              "label": "Drone",
+              "image": "/icons/drone.svg"
+            },
+            {
+              "value": "bag",
+              "label": "Mochilas e capas",
+              "image": "/icons/bag.svg"
+            },
+            {
+              "value": "tag",
+              "label": "Ofertas",
+              "image": "/icons/tag.svg"
+            },
+            {
+              "value": "grid",
+              "label": "Todas",
+              "image": "/icons/grid.svg"
+            }
+          ],
+          "default": "auto"
+        },
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Imagem",
+          "help": "Vazia, vale o ícone."
+        },
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Nome",
+          "help": "Vazio, vale o nome da categoria."
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Disposição",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "tiles",
+          "label": "Blocos"
+        },
+        {
+          "value": "circles",
+          "label": "Círculos"
+        },
+        {
+          "value": "pills",
+          "label": "Etiquetas"
+        }
+      ],
+      "default": "tiles"
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em cima e embaixo",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "small",
+          "label": "Pequeno"
+        },
+        {
+          "value": "medium",
+          "label": "Médio"
+        },
+        {
+          "value": "large",
+          "label": "Grande"
+        }
+      ],
+      "default": "medium"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, segue o fundo da página."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
+    }
+  ]
+}

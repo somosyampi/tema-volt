@@ -1,0 +1,247 @@
+{
+  "name": "Produto",
+  "icon": "shirt",
+  "pages": [
+    "product"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "show_breadcrumbs",
+      "type": "boolean",
+      "label": "Trilha de navegação",
+      "group": "Informações",
+      "default": true
+    },
+    {
+      "id": "show_brand",
+      "type": "boolean",
+      "label": "Marca",
+      "group": "Informações",
+      "default": true
+    },
+    {
+      "id": "show_ratings",
+      "type": "boolean",
+      "label": "Nota das avaliações",
+      "group": "Informações",
+      "default": true
+    },
+    {
+      "id": "show_installments",
+      "type": "boolean",
+      "label": "Parcelas",
+      "group": "Informações",
+      "default": true
+    },
+    {
+      "id": "show_warranty",
+      "type": "boolean",
+      "label": "Garantia",
+      "group": "Informações",
+      "default": true
+    },
+    {
+      "id": "add_label",
+      "type": "text",
+      "label": "Texto do botão de compra",
+      "group": "Compra",
+      "placeholder": "Adicionar ao carrinho",
+      "default": "Adicionar ao carrinho"
+    },
+    {
+      "id": "low_stock",
+      "type": "number",
+      "label": "Aviso de estoque baixo",
+      "group": "Compra",
+      "help": "Com até quantas unidades o produto avisa que está acabando; 0 desliga o aviso.",
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "default": 5
+    },
+    {
+      "id": "trust",
+      "type": "list",
+      "label": "Garantias da compra",
+      "group": "Compra",
+      "max": 4,
+      "help": "Aparecem embaixo do botão de compra.",
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "display": "images",
+          "options": [
+            {
+              "value": "truck",
+              "label": "Frete e entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "card",
+              "label": "Parcelamento",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Garantia",
+              "image": "/icons/shield.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Compra segura",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "refresh",
+              "label": "Troca e devolução",
+              "image": "/icons/refresh.svg"
+            },
+            {
+              "value": "support",
+              "label": "Atendimento",
+              "image": "/icons/support.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "box",
+              "label": "Embalagem",
+              "image": "/icons/box.svg"
+            },
+            {
+              "value": "star",
+              "label": "Avaliação",
+              "image": "/icons/star.svg"
+            },
+            {
+              "value": "bolt",
+              "label": "Potência e carregamento",
+              "image": "/icons/bolt.svg"
+            },
+            {
+              "value": "battery",
+              "label": "Bateria",
+              "image": "/icons/battery.svg"
+            },
+            {
+              "value": "screen",
+              "label": "Tela",
+              "image": "/icons/screen.svg"
+            },
+            {
+              "value": "camera",
+              "label": "Câmera",
+              "image": "/icons/camera.svg"
+            },
+            {
+              "value": "chip",
+              "label": "Processador",
+              "image": "/icons/chip.svg"
+            },
+            {
+              "value": "storage",
+              "label": "Armazenamento",
+              "image": "/icons/storage.svg"
+            },
+            {
+              "value": "signal",
+              "label": "Sinal e 5G",
+              "image": "/icons/signal.svg"
+            },
+            {
+              "value": "wifi",
+              "label": "Wi-Fi",
+              "image": "/icons/wifi.svg"
+            },
+            {
+              "value": "bluetooth",
+              "label": "Bluetooth",
+              "image": "/icons/bluetooth.svg"
+            },
+            {
+              "value": "droplet",
+              "label": "Resistência à água",
+              "image": "/icons/droplet.svg"
+            },
+            {
+              "value": "gauge",
+              "label": "Desempenho",
+              "image": "/icons/gauge.svg"
+            }
+          ],
+          "default": "shield"
+        },
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        }
+      ],
+      "default": [
+        {
+          "icon": "truck",
+          "text": "Entrega para todo o Brasil"
+        },
+        {
+          "icon": "shield",
+          "text": "Produto original com nota fiscal"
+        },
+        {
+          "icon": "refresh",
+          "text": "7 dias para trocar ou devolver"
+        }
+      ]
+    },
+    {
+      "id": "show_kits",
+      "type": "boolean",
+      "label": "Kits",
+      "group": "Conteúdo",
+      "default": true
+    },
+    {
+      "id": "show_video",
+      "type": "boolean",
+      "label": "Vídeo do produto",
+      "group": "Conteúdo",
+      "default": true
+    },
+    {
+      "id": "show_specifications",
+      "type": "boolean",
+      "label": "Ficha técnica",
+      "group": "Conteúdo",
+      "default": true
+    },
+    {
+      "id": "specifications_title",
+      "type": "text",
+      "label": "Título da ficha técnica",
+      "group": "Conteúdo",
+      "default": "Ficha técnica"
+    },
+    {
+      "id": "show_shipping",
+      "type": "boolean",
+      "label": "Entrega e trocas",
+      "group": "Conteúdo",
+      "default": true
+    }
+  ]
+}

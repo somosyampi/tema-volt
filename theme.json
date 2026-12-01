@@ -1,0 +1,56 @@
+{
+  "name": "Volt",
+  "version": "1.0.0",
+  "model": 2,
+  "hosts": {
+    "frame": [
+      "https://www.youtube-nocookie.com"
+    ],
+    "img": [
+      "https://i.ytimg.com"
+    ]
+  },
+  "catalog": {
+    "description": "Um tema preciso para lojas de eletrônicos, informática e acessórios: grade técnica, preços e especificações em fonte mono, comparativo de produtos, ofertas com contagem regressiva e destaques técnicos. Cabeçalho, carrinho, rodapé, cards e página de produto têm estilos para escolher no editor.",
+    "highlights": [
+      "Feito para eletrônicos, informática, áudio, games e acessórios",
+      "Comparativo de 2 a 4 produtos, com as linhas escritas no editor",
+      "Ofertas com contagem regressiva até o fim do dia ou até uma data",
+      "Destaques técnicos com ícones e números, como bateria e tela",
+      "Categorias com ícones, marcas e benefícios de garantia e frete",
+      "Cards com parcelas, preço no Pix, selo de desconto e compra rápida",
+      "Presets Claro, Escuro e Grafite com lima, cada um com seus estilos",
+      "Três estilos de cabeçalho, carrinho, rodapé e card, à escolha no editor"
+    ],
+    "changes": [
+      "Primeira versão do tema."
+    ],
+    "demo": "https://tema-volt.yampi-store.com",
+    "images": [
+      {
+        "src": "catalogo/inicio-computador.webp",
+        "alt": "Página inicial no computador, no preset Claro, com o banner principal e os números em destaque"
+      },
+      {
+        "src": "catalogo/inicio-celular.webp",
+        "alt": "Página inicial no celular, no preset Claro"
+      },
+      {
+        "src": "catalogo/produto-computador.webp",
+        "alt": "Página de produto no preset Grafite com lima, com o cabeçalho compacto, as miniaturas embaixo e a descrição em acordeão"
+      },
+      {
+        "src": "catalogo/produto-celular.webp",
+        "alt": "Página de produto no celular, no preset Grafite com lima, com a barra de compra fixa"
+      },
+      {
+        "src": "catalogo/categoria-computador.webp",
+        "alt": "Categoria Bolsas no preset Escuro, com o logo no centro, a barra de categorias e os cards em vitrine"
+      },
+      {
+        "src": "catalogo/categoria-celular.webp",
+        "alt": "Categoria Bolsas no celular, no preset Escuro"
+      }
+    ]
+  }
+}

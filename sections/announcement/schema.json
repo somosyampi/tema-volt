@@ -1,0 +1,50 @@
+{
+  "name": "Barra de aviso",
+  "icon": "megaphone",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "settings": [
+    {
+      "id": "messages",
+      "type": "list",
+      "label": "Mensagens",
+      "max": 4,
+      "fields": [
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto",
+          "placeholder": "Frete grátis acima de R$ 299"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "default": [],
+      "help": "Vazia, a barra mostra as condições de pagamento da loja."
+    },
+    {
+      "id": "only_home",
+      "type": "boolean",
+      "label": "Só na página inicial",
+      "default": false
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "group": "Cores",
+      "help": "Vazio, segue a cor da barra de aviso nas configurações do tema."
+    },
+    {
+      "id": "text_color",
+      "type": "color",
+      "label": "Cor do texto",
+      "group": "Cores"
+    }
+  ]
+}
