@@ -30,10 +30,11 @@ arquivo, como trabalhar no tema.
    arquivos do tema. O build roda sem rede, com as versões que a plataforma escolhe, e recusa qualquer outro
    import.
 4. **JavaScript no navegador só onde HTML e CSS não chegam.** Menu, filtros, ordenação e carrinho são popover e
-   `<dialog>`; carrosséis, scroll-snap; perguntas, `<details>`. Uma ilha é um componente `'use client'`,
-   exportado pelo nome, com duas pontas que usam o mesmo nome:
-   - no servidor, ele é desenhado dentro do `island()` do `src/island.tsx`, que põe o marcador `yampi-island`
-     com o nome e as props;
+   `<dialog>`; carrosséis, scroll-snap; perguntas, `<details>`. O tema pede a Popover API (Safari 17, Chrome
+   114, Firefox 125): sem ela, o menu e os filtros ficam escondidos, e as categorias seguem no rodapé. Uma ilha
+   é um componente `'use client'`, exportado pelo nome, com duas pontas que usam o mesmo nome:
+   - no servidor, o build do núcleo o desenha dentro do `island()` do `src/island.tsx`, que põe o marcador
+     `yampi-island` com o nome e as props;
    - no navegador, o `src/client.tsx` o registra no `ISLANDS`.
 
    Sem uma das pontas, o componente fica sem comportamento.
