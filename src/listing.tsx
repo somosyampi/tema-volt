@@ -106,7 +106,7 @@ export function ListingView({ listing, store, model, settings, title, empty, aft
             {filtering > 0 && <span className="tool-count">{filtering}</span>}
           </button>
         )}
-        {products.length > 1 && (
+        {total > 1 && (
           <div className="sort">
             <button className="tool" popoverTarget="ordenar">
               <span className="sort-label">Ordenar por</span> {current}
