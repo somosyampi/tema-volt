@@ -93,15 +93,15 @@ export function Card({ product, options, sizes = CARD_SIZES, eager = false, prio
   )
 }
 
-type GridProps = { products: CardProduct[]; options: CardOptions; sizes?: string; eager?: number; layout?: string; columns?: number; lines?: boolean; className?: string }
+type GridProps = { products: CardProduct[]; options: CardOptions; sizes?: string; eager?: number; layout?: string; columns?: number; lines?: boolean }
 
 const railSizes = (columns: number) => `(min-width: 1200px) ${Math.round(1320 / columns)}px, (min-width: 700px) ${Math.round(100 / Math.min(columns, 3))}vw, 62vw`
 
-export function Grid({ products, options, sizes, eager = 0, layout = 'grid', columns = 4, lines = false, className = '' }: GridProps) {
+export function Grid({ products, options, sizes, eager = 0, layout = 'grid', columns = 4, lines = false }: GridProps) {
   const rail = layout === 'carousel'
 
   const list = (
-    <ul className={`grid ${className}`} data-rail={rail || undefined} data-lines={lines || undefined} style={{ '--cols': columns } as CSSProperties}>
+    <ul className="grid" data-rail={rail || undefined} data-lines={lines || undefined} style={{ '--cols': columns } as CSSProperties}>
       {products.map((product, index) => (
         <Card key={product.id} product={product} options={options} sizes={sizes ?? (rail ? railSizes(columns) : CARD_SIZES)} eager={index < eager} priority={index < Math.min(eager, 2)} />
       ))}
