@@ -747,6 +747,52 @@
     "help": "O botão de carrinho no card, que adiciona o produto sem abrir a página dele."
   },
   {
+    "id": "product_gallery",
+    "type": "select",
+    "label": "Fotos",
+    "group": "Página de produto",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "side",
+        "label": "Miniaturas ao lado"
+      },
+      {
+        "value": "below",
+        "label": "Miniaturas embaixo"
+      },
+      {
+        "value": "grid",
+        "label": "Em grade"
+      }
+    ],
+    "default": "side",
+    "help": "No celular, as miniaturas ficam embaixo e a grade vira um carrossel."
+  },
+  {
+    "id": "product_details",
+    "type": "select",
+    "label": "Descrição e ficha técnica",
+    "group": "Página de produto",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "panels",
+        "label": "Lado a lado"
+      },
+      {
+        "value": "tabs",
+        "label": "Em abas"
+      },
+      {
+        "value": "accordion",
+        "label": "Em acordeão"
+      }
+    ],
+    "default": "panels",
+    "help": "Em acordeão, ficam junto do botão de compra."
+  },
+  {
     "id": "motion",
     "type": "select",
     "label": "Ao rolar a página",
