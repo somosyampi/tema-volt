@@ -9,5 +9,48 @@
     "img": [
       "https://i.ytimg.com"
     ]
+  },
+  "catalog": {
+    "description": "Um tema preciso para lojas de eletrônicos, informática e acessórios: grade técnica, preços e especificações em fonte mono, comparativo de produtos, ofertas com contagem regressiva e destaques técnicos. Traz três estilos prontos, claro, escuro e grafite, e tudo se ajusta no editor visual.",
+    "highlights": [
+      "Feito para eletrônicos, informática, áudio, games e acessórios",
+      "Comparativo de 2 a 4 produtos, com as linhas escritas no editor",
+      "Ofertas com contagem regressiva até o fim do dia ou até uma data",
+      "Destaques técnicos com ícones e números, como bateria e tela",
+      "Categorias com ícones, marcas e benefícios de garantia e frete",
+      "Cards com parcelas, preço no Pix, selo de desconto e compra rápida",
+      "Três estilos prontos: Claro, Escuro e Grafite com lima",
+      "Cores, fontes, cantos, botões e cards ajustáveis sem código"
+    ],
+    "changes": [
+      "Primeira versão do tema."
+    ],
+    "demo": "https://tema-volt.yampi-store.com",
+    "images": [
+      {
+        "src": "catalogo/inicio-computador.webp",
+        "alt": "Página inicial no computador, com o banner principal e os números em destaque"
+      },
+      {
+        "src": "catalogo/inicio-celular.webp",
+        "alt": "Página inicial no celular"
+      },
+      {
+        "src": "catalogo/produto-computador.webp",
+        "alt": "Página de produto no computador, com fotos, numeração e garantias da compra"
+      },
+      {
+        "src": "catalogo/produto-celular.webp",
+        "alt": "Página de produto no celular, com a barra de compra fixa"
+      },
+      {
+        "src": "catalogo/categoria-computador.webp",
+        "alt": "Categoria Bolsas no computador, com subcategorias e ordenação"
+      },
+      {
+        "src": "catalogo/categoria-celular.webp",
+        "alt": "Categoria Bolsas no celular"
+      }
+    ]
   }
 }
