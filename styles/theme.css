@@ -115,7 +115,7 @@ button {
 }
 
 :focus-visible {
-  outline: 2px solid currentColor;
+  outline: 2px solid var(--ring, var(--c-text));
   outline-offset: 2px;
 }
 
@@ -238,6 +238,7 @@ button {
 }
 
 .s[data-tone] {
+  --ring: var(--s-text, var(--c-text));
   --c-muted: color-mix(in srgb, currentColor 72%, transparent);
   --c-line: color-mix(in srgb, currentColor 16%, transparent);
   --grid-c: color-mix(in srgb, currentColor 9%, transparent);
@@ -417,6 +418,8 @@ button {
 }
 
 .notice {
+  --ring: var(--notice-fg, var(--c-notice-text, var(--c-bg)));
+
   overflow: hidden;
   background: var(--notice-bg, var(--c-notice, var(--c-text)));
   color: var(--notice-fg, var(--c-notice-text, var(--c-bg)));
@@ -491,6 +494,7 @@ button {
 .hd {
   --hd-line: color-mix(in srgb, currentColor 12%, transparent);
   --hd-soft: color-mix(in srgb, currentColor 5%, transparent);
+  --ring: var(--c-header-text, var(--c-text));
 
   position: var(--header-position, sticky);
   top: 0;
@@ -663,6 +667,8 @@ button {
 
 .menu,
 .filters {
+  --ring: var(--c-text);
+
   position: fixed;
   inset: 0 auto 0 0;
   width: min(88vw, 380px);
@@ -810,6 +816,8 @@ button {
   }
 
   .hd[data-menu='bar'] .menu {
+    --ring: var(--c-header-text, var(--c-text));
+
     position: static;
     display: flex;
     gap: 24px;
@@ -855,6 +863,8 @@ button {
 
   /* O atraso deixa o cursor cruzar outras categorias até o submenu sem trocá-lo. */
   .hd[data-menu='bar'] .menu-list ul {
+    --ring: var(--c-text);
+
     position: absolute;
     top: 100%;
     left: 0;
@@ -1752,6 +1762,7 @@ button {
 
 .deals-in {
   --deals-fg: var(--s-text, var(--c-bg));
+  --ring: var(--deals-fg);
 
   position: relative;
   display: grid;
@@ -4571,6 +4582,7 @@ button.gallery-main:enabled {
 }
 
 .ft {
+  --ring: var(--c-footer-text);
   --c-line: color-mix(in srgb, currentColor 14%, transparent);
   --c-muted: color-mix(in srgb, currentColor 66%, transparent);
 
