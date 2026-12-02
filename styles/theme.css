@@ -3806,6 +3806,10 @@ button.gallery-main:enabled {
   color: var(--c-save);
 }
 
+.cashback-from {
+  color: var(--c-muted);
+}
+
 .stock-low {
   display: flex;
   gap: 8px;
