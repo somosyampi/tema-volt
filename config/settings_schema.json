@@ -817,7 +817,7 @@
       }
     ],
     "default": "sidebar",
-    "help": "No celular, os filtros abrem sempre num painel."
+    "help": "Os filtros vêm do cadastro dos produtos da loja: a marca, as categorias e os filtros de cada produto, como cor e acabamento. No celular, os filtros abrem sempre num painel."
   },
   {
     "id": "motion",
