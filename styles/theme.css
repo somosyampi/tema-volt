@@ -3950,6 +3950,24 @@ button.gallery-main:enabled {
   white-space: nowrap;
 }
 
+.spend-tiers {
+  margin-top: 22px;
+}
+
+.spend-tiers ul {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.spend-tiers li {
+  padding: 12px 14px;
+  border: 1px solid var(--c-line);
+  border-radius: var(--r-sm);
+  background: var(--c-surface);
+  font: 13px/1.4 var(--mono);
+}
+
 [data-tiers='cards'] .tiers ul {
   grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
 }
