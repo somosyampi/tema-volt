@@ -185,7 +185,8 @@ button {
   color: var(--c-muted);
 }
 
-.kicker::before {
+.kicker::before,
+.popular .eyebrow::before {
   flex: none;
   width: 7px;
   height: 7px;
