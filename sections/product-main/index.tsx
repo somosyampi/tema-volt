@@ -54,7 +54,7 @@ export default function ProductMain({ settings, store, model }: Props) {
       prices={settings.show_installments ? product.prices : { ...product.prices, installments: undefined }}
       variations={product.variations}
       skus={gallery === 'grid' ? product.skus.map((sku) => ({ ...sku, images: { data: [] } })) : product.skus}
-      tiers={product.tiers}
+      tiers={settings.show_tiers ? product.tiers : []}
       flags={product.flags}
       ratings={settings.show_ratings ? product.rated?.ratings : undefined}
       warranty={settings.show_warranty ? product.warranty : undefined}
@@ -69,6 +69,7 @@ export default function ProductMain({ settings, store, model }: Props) {
       thumb={{ width: 72, height: 72 }}
       labels={{
         add: settings.add_label || 'Adicionar ao carrinho',
+        ...(settings.tiers_title && { tiers: settings.tiers_title }),
         ...(settings.cashback_text && { cashback: cashbackText(settings.cashback_text) }),
         ...(settings.cashback_from_text && { cashbackFrom: cashbackText(settings.cashback_from_text) }),
       }}
@@ -83,7 +84,7 @@ export default function ProductMain({ settings, store, model }: Props) {
           ))}
         </ul>
       )}
-      {settings.show_kits && product.kits.map((kit) => <KitOffer key={kit.id} kit={kit} labels={KIT_LABELS} />)}
+      {settings.show_kits && product.kits.map((kit) => <KitOffer key={kit.id} kit={kit} labels={settings.kits_title ? { ...KIT_LABELS, eyebrow: settings.kits_title } : KIT_LABELS} />)}
       {settings.show_video && product.video && <Video url={product.video} title={`Vídeo de ${product.name}`} sizes={PHOTO_SIZES} />}
       {details === 'accordion'
         ? parts.map((part, index) => (
@@ -103,7 +104,7 @@ export default function ProductMain({ settings, store, model }: Props) {
   )
 
   return (
-    <div className="page pdp" data-gallery={gallery}>
+    <div className="page pdp" data-gallery={gallery} data-tiers={settings.tiers_style} data-kits={settings.kits_style}>
       <JsonLd
         data={productSchema({
           id: product.id,
