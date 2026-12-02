@@ -1,6 +1,6 @@
 {
   "name": "Volt",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "model": 2,
   "hosts": {
     "frame": [
@@ -23,7 +23,11 @@
       "Três estilos de cabeçalho, carrinho, rodapé e card, à escolha no editor"
     ],
     "changes": [
-      "Primeira versão do tema."
+      "Busca com termos sugeridos pela loja antes dos mais buscados, e o título dessa lista editável",
+      "Filtros com quantos grupos começam abertos, um aberto por vez e marca e categorias ligáveis",
+      "Cashback no produto em percentual, em reais ou automático, com texto editável e aviso do valor mínimo",
+      "Desconto pelo valor da compra no produto, com título e nota editáveis",
+      "Desconto progressivo, kits e compre junto com título e estilo próprios"
     ],
     "demo": "https://tema-volt.yampi-store.com",
     "images": [

@@ -52,6 +52,34 @@ arquivo, como trabalhar no tema.
    configurações globais, sem `css`, que chegam ao HTML como `data-*`; os presets os combinam. O cabeçalho
    transparente se sobrepõe ao banner pela altura em `--hd-h`: quem muda a altura do cabeçalho muda o token.
 
+## Estilo do tema
+
+- **Segmento:** eletrônicos, informática, áudio, games e acessórios, para quem compara antes de comprar.
+- **Tom:** preciso, técnico e confiável, de ficha técnica: o número vem antes do adjetivo ("Desempenho que
+  aparece nos números", "Compare e escolha o seu"). Os textos são objetivos e lembram o que dá segurança na
+  compra: nota fiscal, garantia, entrega, parcelas.
+- **Tipografia:** Space Grotesk nos títulos, no peso 600 e com as letras juntas (-0,02em); Sora no texto, em
+  15px, geométrica e clara. A JetBrains Mono (`--mono`) é a voz técnica: preço, parcelas, especificações,
+  contagem regressiva, nota e o comparativo. Rótulos em maiúsculas.
+- **Cores:** `--c-bg` cinza-azulado claro, `--c-surface` branco nos cards e painéis, `--c-text` azul-marinho
+  quase preto, `--c-accent` azul elétrico, `--c-sale` vermelho, `--c-save` verde e `--c-star` âmbar. Rodapé
+  azul-marinho. `--tint`, `--soft` e `--mark` derivam do acento e do texto.
+- **Formas e ritmo:** cantos de 12px (`--r`, com `--r-sm`), botão que segue os cantos e uma grade técnica de
+  linhas de 1px (`--grid-c`), que o lojista deixa visível, discreta ou desliga, também como quadriculado no
+  banner. Ritmo denso, de loja de catálogo: seções de 56 a 104px vezes `spacing` e foto quadrada, inteira.
+- **Variações:** cabeçalho com barra de categorias, com o logo no centro ou compacto com botão de categorias;
+  carrinho em gaveta, janela ou flutuante; rodapé em colunas, centralizado ou marca grande; card em moldura,
+  vitrine ou ficha técnica; galeria ao lado, embaixo ou em grade; detalhes do produto lado a lado, em abas ou
+  em acordeão; filtros na lateral, no topo ou num painel; vitrines separadas ou em grade técnica.
+- **Presets:** Claro (o padrão), Escuro (quase preto com ciano e rosa na promoção, cabeçalho centralizado e
+  transparente, card de vitrine, galeria em grade) e Grafite com lima (lima sobre grafite, títulos em Sora
+  maiúscula e negrito, botão reto em mono, cantos retos, card de ficha técnica).
+- **Fotos:** produto recortado em fundo branco ou cinza neutro, de frente e em três quartos, com detalhes de
+  portas e acabamento; nos banners, o aparelho em cena escura ou numa mesa de trabalho, com luz de estúdio. Sem
+  logo de fabricante, tela com sistema reconhecível nem rosto identificável.
+- **Evite:** serifa, tons pastel ou terrosos, ornamento, pílula e cantos muito redondos no padrão, mono em texto
+  corrido e adjetivo vago no lugar do dado ("o melhor do mercado").
+
 ## Antes de dar por pronto
 
 - `npm run build`: valida o contrato e compila.
@@ -82,5 +110,5 @@ arquivo, como trabalhar no tema.
 
 ## Pull requests
 
-- Toda mudança entra por branch e pull request, com a label `headless-store`. O merge fica com quem revisa.
+- Toda mudança entra por branch e pull request. O merge fica com quem revisa.
 - A descrição é curta, em português: o que muda, por quê, o que quem usa precisa trocar e como foi conferido.

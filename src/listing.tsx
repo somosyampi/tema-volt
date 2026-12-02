@@ -68,7 +68,10 @@ export function ListingView({ listing, store, model, settings, title, empty, aft
   const { state, base, extra, total, pages, products } = listing
   const href = (next: ListingState) => listingHref(base, next, extra)
   const filters = (model.settings.listing_filters as string) ?? 'sidebar'
-  const facets = filters === 'hidden' ? [] : listing.facets
+  const facets =
+    filters === 'hidden'
+      ? []
+      : listing.facets.filter(({ param }) => (settings.filter_brands || !param.startsWith('brand')) && (settings.filter_categories || !param.startsWith('categor')))
   const filtering = Object.values(state.filters ?? {}).flat().length
   const options: [Sort | undefined, string][] = [[undefined, 'Relevância'], ...ORDER.filter((sort) => settings[`sort_${sort}`]).map((sort): [Sort, string] => [sort, SORTS[sort]])]
   const current = options.find(([sort]) => sort === state.sort_by)?.[1] ?? options[0][1]
@@ -129,7 +132,16 @@ export function ListingView({ listing, store, model, settings, title, empty, aft
       </div>
 
       <div className="lst-body">
-        <Filters facets={facets} state={state} base={base} extra={extra} total={total} labels={FILTER_LABELS} />
+        <Filters
+          facets={facets}
+          state={state}
+          base={base}
+          extra={extra}
+          total={total}
+          open={settings.filters_open === 'all' ? undefined : Number(settings.filters_open)}
+          exclusive={settings.filters_exclusive}
+          labels={FILTER_LABELS}
+        />
         <div className="lst-main">
           {products.length > 0 ? (
             <Grid products={products} options={cardOptions(model)} sizes={GRID_SIZES} eager={4} columns={settings.columns} lines={settings.grid_style === 'lines'} />

@@ -185,7 +185,8 @@ button {
   color: var(--c-muted);
 }
 
-.kicker::before {
+.kicker::before,
+.popular .eyebrow::before {
   flex: none;
   width: 7px;
   height: 7px;
@@ -3805,6 +3806,10 @@ button.gallery-main:enabled {
   color: var(--c-save);
 }
 
+.cashback-from {
+  color: var(--c-muted);
+}
+
 .stock-low {
   display: flex;
   gap: 8px;
@@ -3943,6 +3948,41 @@ button.gallery-main:enabled {
   font-family: var(--mono);
   font-size: 13px;
   white-space: nowrap;
+}
+
+.spend-tiers {
+  margin-top: 22px;
+}
+
+.spend-tiers ul {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.spend-tiers li {
+  padding: 12px 14px;
+  border: 1px solid var(--c-line);
+  border-radius: var(--r-sm);
+  background: var(--c-surface);
+  font: 13px/1.4 var(--mono);
+}
+
+[data-tiers='cards'] .tiers ul {
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+}
+
+[data-tiers='cards'] .tiers button {
+  flex-direction: column;
+  gap: 6px;
+  justify-content: center;
+  height: 100%;
+  padding: 16px 10px;
+  text-align: center;
+}
+
+[data-tiers='cards'] .tiers button > :last-child {
+  white-space: normal;
 }
 
 .customizations {
@@ -4161,6 +4201,21 @@ button.gallery-main:enabled {
 
 .kit .button {
   width: 100%;
+}
+
+[data-kits='boxed'] .kit {
+  border-color: transparent;
+  background: var(--tint);
+}
+
+[data-kits='boxed'] .kit .pick-media {
+  background: var(--c-surface);
+}
+
+[data-kits='boxed'] .kit :is(.button-ghost, .button-ghost:hover) {
+  border-color: transparent;
+  background: var(--c-button, var(--c-accent));
+  color: var(--c-button-text, var(--c-on-accent));
 }
 
 .pdp-grid {
@@ -4405,6 +4460,13 @@ button.gallery-main:enabled {
 
 .combo + .combo {
   margin-top: 14px;
+}
+
+[data-combos='plain'] .combo {
+  padding-inline: 0;
+  border-width: 1px 0;
+  border-radius: 0;
+  background: none;
 }
 
 .combo-items {
