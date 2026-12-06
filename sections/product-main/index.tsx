@@ -12,7 +12,7 @@ import { Icon } from '../../src/icons'
 import type { Props, Settings } from '../../src/shared'
 import Image from '../../src/shims/image'
 
-const PHOTO_SIZES = '(min-width: 1000px) 46vw, 92vw'
+export const PHOTO_SIZES = '(min-width: 1000px) 46vw, 92vw'
 const GRID_SIZES = '(min-width: 1000px) 360px, 84vw'
 const KIT_LABELS = { add: 'Adicionar kit ao carrinho' }
 
