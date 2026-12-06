@@ -80,7 +80,7 @@ export function ListingView({ listing, store, model, settings, title, empty, aft
   const siblings = settings.show_subcategories ? (parent?.children?.data ?? []) : []
 
   return (
-    <div className="page lst" data-filters={filters} data-facets={facets.length > 0 || undefined} style={{ '--cols': settings.columns, '--cols-side': Math.max(2, settings.columns - 1), '--cols-m': settings.columns_mobile } as CSSProperties}>
+    <div data-yampi-listing="" className="page lst" data-filters={filters} data-facets={facets.length > 0 || undefined} style={{ '--cols': settings.columns, '--cols-side': Math.max(2, settings.columns - 1), '--cols-m': settings.columns_mobile } as CSSProperties}>
       <header className="lst-head">
         {settings.show_breadcrumbs && <Crumbs trail={found?.parent ? [{ name: found.parent.name, href: `/${found.parent.slug}` }] : []} current={title} siteUrl={model.siteUrl} />}
         <div className="lst-title">
