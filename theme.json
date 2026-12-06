@@ -1,6 +1,6 @@
 {
   "name": "Volt",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "model": 2,
   "hosts": {
     "frame": [
@@ -23,11 +23,10 @@
       "Três estilos de cabeçalho, carrinho, rodapé e card, à escolha no editor"
     ],
     "changes": [
-      "Busca com termos sugeridos pela loja antes dos mais buscados, e o título dessa lista editável",
-      "Filtros com quantos grupos começam abertos, um aberto por vez e marca e categorias ligáveis",
-      "Cashback no produto em percentual, em reais ou automático, com texto editável e aviso do valor mínimo",
-      "Desconto pelo valor da compra no produto, com título e nota editáveis",
-      "Desconto progressivo, kits e compre junto com título e estilo próprios"
+      "Landing pages: a página de venda de um produto, com a compra que leva direto ao checkout ou abre o carrinho",
+      "Seções da landing page: compra, contagem regressiva, pessoas na loja, compre junto, avaliações, garantias, perguntas frequentes e imagem e texto",
+      "As seções banners promocionais, carrossel de imagens, imagem com texto, benefícios, destaques técnicos e depoimentos, entre outras, também nas landing pages",
+      "As outras páginas da loja não mudam"
     ],
     "demo": "https://tema-volt.yampi-store.com",
     "images": [
