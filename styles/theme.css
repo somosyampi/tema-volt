@@ -933,7 +933,7 @@ button {
     visibility: visible;
   }
 
-  .hd:not([data-layout='panel']) .menu-list > li:nth-last-child(-n + 2) > ul {
+  .hd:not([data-layout='panel']) .menu-list > li:nth-child(n + 5):nth-last-child(-n + 2) > ul {
     right: 0;
     left: auto;
   }
