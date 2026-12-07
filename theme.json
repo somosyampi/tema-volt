@@ -1,6 +1,6 @@
 {
   "name": "Volt",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "model": 2,
   "hosts": {
     "frame": [
@@ -50,9 +50,7 @@
       "estilos-prontos"
     ],
     "changes": [
-      "Largura da página: contida ou em tela cheia, com banners até a borda e vitrine de 4 a 6 colunas nas telas grandes",
-      "Pontos fortes do produto em números grandes, tirados da ficha técnica, com a descrição depois; o layout anterior segue como opção",
-      "Especificações do produto em lista de nome e valor quando o texto do lojista traz esses pares"
+      "O catálogo de temas mostra os segmentos e os recursos do tema, para quem procura um tema filtrar por eles"
     ],
     "demo": "https://tema-volt.yampi-store.com",
     "images": [
