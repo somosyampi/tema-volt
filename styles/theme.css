@@ -873,6 +873,7 @@ button {
   }
 
   .hd:not([data-layout='panel']) .menu-list > li {
+    position: relative;
     border: 0;
   }
 
@@ -914,7 +915,9 @@ button {
     z-index: 5;
     display: block;
     visibility: hidden;
+    width: max-content;
     min-width: 240px;
+    max-width: min(480px, calc(100vw - 2 * var(--gutter)));
     padding: 12px;
     columns: 2;
     column-gap: 12px;
@@ -928,6 +931,11 @@ button {
 
   .hd:not([data-layout='panel']) .menu-list li:is(:hover, :focus-within) > ul {
     visibility: visible;
+  }
+
+  .hd:not([data-layout='panel']) .menu-list > li:nth-child(n + 5):nth-last-child(-n + 2) > ul {
+    right: 0;
+    left: auto;
   }
 
   .hd:not([data-layout='panel']) .menu-list ul a {
@@ -4427,7 +4435,7 @@ button.gallery-main:enabled {
     overflow-y: auto;
   }
 
-  .pdp[data-gallery='side'] .gallery-main {
+  .pdp[data-gallery='side'] .gallery:has(.gallery-thumbs) .gallery-main {
     grid-row: 1;
     grid-column: 2;
   }
