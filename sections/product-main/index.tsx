@@ -1,9 +1,11 @@
 import { JsonLd } from '@yampi/store-components/json-ld'
 import { KitOffer } from '@yampi/store-components/kit'
 import { plain } from '@yampi/store-components/lib/format'
+import { specs } from '@yampi/store-components/lib/specs'
 import { productSchema } from '@yampi/store-components/lib/schema'
 import { ProductView } from '@yampi/store-components/product-view'
 import { Prose } from '@yampi/store-components/prose'
+import { Specs } from '@yampi/store-components/specs'
 import { SpendTiers } from '@yampi/store-components/spend-tiers'
 import { Video } from '@yampi/store-components/video'
 import { Fragment, type ReactNode } from 'react'
@@ -22,10 +24,12 @@ export default function ProductMain({ settings, store, model }: Props) {
   if (model.page !== 'product') return null
   const { product, siteUrl } = model
   const gallery = (model.settings.product_gallery as string) ?? 'side'
-  const details = (model.settings.product_details as string) ?? 'panels'
+  const highlights = settings.info_layout !== 'panels'
+  const details = highlights ? 'panels' : ((model.settings.product_details as string) ?? 'panels')
   const trust = (settings.trust as Settings[]).filter((item) => item.text)
   const sheet = settings.show_specifications && product.specifications ? product.specifications : null
   const sheetTitle = settings.specifications_title || 'Ficha técnica'
+  const strengths = highlights ? specs(sheet) : null
   const shipping = settings.show_shipping && (
     <div className="prose">
       <p>O frete e o prazo de entrega são calculados no checkout, a partir do seu CEP.</p>
@@ -42,7 +46,7 @@ export default function ProductMain({ settings, store, model }: Props) {
   )
   const parts = [
     product.description && { id: 'descricao', title: 'Descrição', body: <Prose html={product.description} /> },
-    sheet && { id: 'ficha', title: sheetTitle, body: <Prose html={sheet} /> },
+    sheet && { id: 'ficha', title: sheetTitle, body: <Specs html={sheet} /> },
     shipping && { id: 'entrega', title: 'Entrega, trocas e garantia', body: shipping },
   ].filter(Boolean) as { id: string; title: string; body: ReactNode }[]
 
@@ -141,7 +145,27 @@ export default function ProductMain({ settings, store, model }: Props) {
       )}
 
       {details === 'panels' && (product.description || sheet) && (
-        <div className="pdp-details" data-sheet={sheet ? '' : undefined}>
+        <div className="pdp-details" data-sheet={sheet && !strengths ? '' : undefined}>
+          {strengths && (
+            <section className="pdp-strengths" aria-labelledby="ficha">
+              <h2 id="ficha" className="kicker">
+                {sheetTitle}
+              </h2>
+              <dl>
+                {strengths.rows.map(([name, value], index) => (
+                  <div key={index}>
+                    <dt>{name}</dt>
+                    <dd>{value}</dd>
+                  </div>
+                ))}
+              </dl>
+              {strengths.notes.map((note, index) => (
+                <p key={index} className="specs-note">
+                  {note}
+                </p>
+              ))}
+            </section>
+          )}
           {product.description && (
             <section className="pdp-about" aria-labelledby="descricao">
               <h2 id="descricao" className="kicker">
@@ -150,12 +174,12 @@ export default function ProductMain({ settings, store, model }: Props) {
               <Prose html={product.description} />
             </section>
           )}
-          {sheet && (
+          {sheet && !strengths && (
             <section className="pdp-sheet" aria-labelledby="ficha">
               <h2 id="ficha" className="kicker">
                 {sheetTitle}
               </h2>
-              <Prose html={sheet} />
+              <Specs html={sheet} />
             </section>
           )}
         </div>

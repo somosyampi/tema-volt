@@ -399,6 +399,25 @@
       "help": "Em destaque: num bloco na cor do acento, suave, com o botão cheio."
     },
     {
+      "id": "info_layout",
+      "type": "select",
+      "label": "Descrição e detalhes",
+      "group": "Conteúdo",
+      "default": "highlights",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "highlights",
+          "label": "Pontos fortes"
+        },
+        {
+          "value": "panels",
+          "label": "Como nas configurações"
+        }
+      ],
+      "help": "Pontos fortes: os pares da ficha técnica em números grandes, com a descrição depois. Como nas configurações: segue Detalhes do produto."
+    },
+    {
       "id": "show_video",
       "type": "boolean",
       "label": "Vídeo do produto",
