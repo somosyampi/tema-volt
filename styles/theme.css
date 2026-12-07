@@ -4427,7 +4427,7 @@ button.gallery-main:enabled {
     overflow-y: auto;
   }
 
-  .pdp[data-gallery='side'] .gallery-main {
+  .pdp[data-gallery='side'] .gallery:has(.gallery-thumbs) .gallery-main {
     grid-row: 1;
     grid-column: 2;
   }
