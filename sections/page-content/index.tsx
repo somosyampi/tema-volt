@@ -1,5 +1,5 @@
 import { Crumbs } from '../../src/crumbs'
-import { Prose } from '@yampi/store-components/prose'
+import { Prose } from '@useyampi/store-components/prose'
 import type { Props } from '../../src/shared'
 
 export default function PageContent({ model }: Props) {

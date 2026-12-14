@@ -1,4 +1,4 @@
-import { RichText } from '@yampi/store-components/rich-text'
+import { RichText } from '@useyampi/store-components/rich-text'
 import { Icon } from '../../src/icons'
 import { Button, cta, Section, type Props, type Settings } from '../../src/shared'
 

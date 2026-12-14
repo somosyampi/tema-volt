@@ -1,4 +1,4 @@
-import { JsonLd } from '@yampi/store-components/json-ld'
+import { JsonLd } from '@useyampi/store-components/json-ld'
 import Link from './shims/link'
 
 type Crumb = { name: string; href: string }
