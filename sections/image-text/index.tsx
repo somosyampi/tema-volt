@@ -1,5 +1,5 @@
-import type { Banner } from '@yampi/store-components/lib/home'
-import { RichText } from '@yampi/store-components/rich-text'
+import type { Banner } from '@useyampi/store-components/lib/home'
+import { RichText } from '@useyampi/store-components/rich-text'
 import { Art, Button, cta, exampleBanner, Section, type Props } from '../../src/shared'
 
 export default function ImageText({ settings, store, preview }: Props) {

@@ -1,4 +1,4 @@
-import type { Banner } from '@yampi/store-components/lib/home'
+import type { Banner } from '@useyampi/store-components/lib/home'
 import { Art, Button, cta, exampleBanner, Section, type Props, type Settings } from '../../src/shared'
 import { Slides } from '../../src/slides'
 
